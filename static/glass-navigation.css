@@ -1,0 +1,50 @@
+body > .site-header {
+  position: fixed;
+  inset: 0 0 auto;
+  z-index: 30;
+}
+
+.skip-link:focus { z-index: 31; }
+
+.site-header .header-inner {
+  margin-top: 14px;
+  border-color: rgba(255, 255, 255, .32);
+  background: rgba(255, 255, 255, .16);
+  box-shadow: 0 10px 30px rgba(20, 20, 40, .12);
+  -webkit-backdrop-filter: blur(12px);
+  backdrop-filter: blur(12px);
+}
+
+.site-header.is-scrolled .header-inner {
+  min-height: 58px;
+  margin-top: 8px;
+  padding-block: 5px;
+  border-color: rgba(227, 231, 241, .95);
+  background: rgba(255, 255, 255, .94);
+  box-shadow: var(--shadow);
+}
+
+/* 插画上的白字随滚动恢复为导航原有的深色文字。 */
+:is(.home-page, .notes-public, .mimosa-volume-page) .site-header:not(.is-scrolled)
+  :is(.brand, .brand-light, nav > a, .text-button) {
+  color: #fff;
+  text-shadow: 0 1px 5px rgba(30, 25, 45, .7);
+}
+
+:is(.home-page, .notes-public, .mimosa-volume-page) .site-header:not(.is-scrolled) nav > a:is(.active, :hover) {
+  background: rgba(255, 255, 255, .22);
+}
+
+.site-header.is-scrolled :is(.brand, .brand-light, nav > a, .text-button) { color: var(--ink); }
+.site-header.is-scrolled nav > a:is(.active, :hover) { color: var(--green); background: var(--soft); }
+
+@media (min-width: 761px) {
+  /* 首页留出插画首屏，收藏册已有顶部间距。 */
+  body:not(.home-page, .blue-box-page) { padding-top: 88px; }
+  html:not(:has(.home-page, .blue-box-page)) { scroll-padding-top: 80px; }
+}
+
+@media (max-width: 620px) {
+  .home-page .site-header:not(.is-scrolled) nav :is(a, .text-button) { color: var(--ink); text-shadow: none; }
+  .home-page .site-header:not(.is-scrolled) nav > a:is(.active, :hover) { color: var(--green); background: var(--soft); }
+}

@@ -1,5 +1,16 @@
 // 轻量导航交互与表单预览；书籍数据仍由 Flask 处理。
 const siteHeader = document.querySelector('.site-header');
+const seriesSettings = document.querySelector('.cost-series-settings');
+if (seriesSettings) {
+  seriesSettings.querySelector('.cost-selection-actions').hidden = false;
+  for (const button of seriesSettings.querySelectorAll('[data-select-series]')) {
+    button.addEventListener('click', () => {
+      for (const checkbox of seriesSettings.querySelectorAll('input[name="public_series"]')) {
+        checkbox.checked = button.dataset.selectSeries === 'all';
+      }
+    });
+  }
+}
 const navToggle = document.querySelector('.nav-toggle');
 if (siteHeader && navToggle) {
   const closeMenu = () => {
@@ -34,11 +45,6 @@ if (coverInput) {
   coverInput.addEventListener('change', () => {
     const file = coverInput.files[0];
     if (!file) return;
-    if (file.size > 5 * 1024 * 1024) {
-      alert('封面图片请小于 5 MB。');
-      coverInput.value = '';
-      return;
-    }
     if (previewURL) URL.revokeObjectURL(previewURL);
     previewURL = URL.createObjectURL(file);
     const preview = document.getElementById('cover-preview');
@@ -56,11 +62,6 @@ document.querySelectorAll('input[data-preview-target]').forEach((input) => {
   input.addEventListener('change', () => {
     const file = input.files[0];
     if (!file) return;
-    if (file.size > 5 * 1024 * 1024) {
-      alert('每张图片请小于 5 MB。');
-      input.value = '';
-      return;
-    }
     if (previewURL) URL.revokeObjectURL(previewURL);
     previewURL = URL.createObjectURL(file);
     preview.src = previewURL;
@@ -89,10 +90,8 @@ if (articleImages) {
     preview.replaceChildren();
     const files = [...articleImages.files];
     const retained = removalBoxes.filter((box) => !box.checked).length;
-    const totalSize = files.reduce((sum, file) => sum + file.size, 0);
-    if (retained + files.length > 9 || totalSize > 30 * 1024 * 1024 ||
-        files.some((file) => file.size > 10 * 1024 * 1024)) {
-      alert('每篇最多 9 张图片；每张不超过 10 MB，本次上传合计不超过 30 MB。静态图片每张上限为 5 MB。');
+    if (retained + files.length > 9) {
+      alert('每篇随笔最多添加 9 张图片。');
       articleImages.value = '';
       return;
     }

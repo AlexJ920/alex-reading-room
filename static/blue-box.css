@@ -1,0 +1,143 @@
+.blue-box-page { padding-top: 88px; }
+.blue-box-page.notes-page::before {
+  --wallpaper-wash: rgba(241, 247, 255, .25);
+  background-image: linear-gradient(var(--wallpaper-wash), var(--wallpaper-wash)),
+                    var(--album-wallpaper, url("blue-box-wallpaper.jpg?v=5"));
+}
+.silver-mimosa-page { --album-wallpaper: url("silver-mimosa-wallpaper.jpg"); }
+.makeine-page { --album-wallpaper: url("makeine-wallpaper.jpg?v=2"); }
+.makeine-page .album-sketch {
+  width: min(100%, 320px);
+  height: auto;
+  aspect-ratio: 1;
+  object-fit: cover;
+  object-position: center top;
+  place-self: end center;
+}
+.blue-album {
+  --ink: #203b49;
+  --muted-ink: #506b74;
+  --rule: #cddcda;
+  --panel-opacity: .72;
+  max-width: 1080px;
+  margin: 26px auto 64px;
+  color: var(--ink);
+}
+.blue-album a:focus-visible { outline: 3px solid #267799; outline-offset: 3px; }
+.album-back { display: inline-block; color: var(--ink); font-size: 14px; margin-bottom: 16px; padding: 4px 11px; background: rgba(255,255,255,.90); border-radius: 20px; }
+.album-hero {
+  isolation: isolate;
+  display: grid;
+  grid-template-columns: minmax(0, 52fr) minmax(0, 48fr);
+  background: rgba(255,255,255,var(--panel-opacity));
+  overflow: hidden;
+  border: 1px solid var(--rule);
+  border-radius: 22px;
+}
+.album-sketch { grid-column: 3; display: block; align-self: center; width: 100%; height: auto; }
+.album-artwork { display: contents; }
+.album-intro:only-child { grid-column: 1 / -1; }
+@media (min-width: 651px) {
+  .album-hero:has(.album-sketch) { grid-template-columns: minmax(0, 43fr) minmax(0, 33fr) minmax(0, 24fr); }
+  .album-hero:has(.album-sketch) .album-stack { width: min(63%, 166px); height: auto; }
+}
+.photo-volume-label { display: none; }
+.album-intro { align-self: center; padding: clamp(22px, 3vw, 40px) 0 clamp(22px, 3vw, 40px) clamp(18px, 2.6vw, 36px); }
+.album-kicker { color: #326964; letter-spacing: .26em; font: 700 13px/1.4 system-ui,sans-serif; margin: 0 0 14px; }
+.blue-album h1, .blue-album h2 { color: var(--ink); font-family: "Noto Serif SC","Songti SC",SimSun,serif; }
+.blue-album h1 { font-size: clamp(40px, 4.7vw, 64px); line-height: 1.16; letter-spacing: .04em; margin: 0; overflow-wrap: anywhere; }
+.album-byline { color: var(--muted-ink); margin: 12px 0 28px; }
+.album-counts { display: flex; gap: 18px; color: var(--muted-ink); }
+.album-counts b { color: var(--ink); font: 600 24px Georgia,serif; }
+.album-intro nav { display: flex; flex-wrap: wrap; gap: 10px 17px; margin-top: 22px; align-items: center; }
+.album-intro nav a { font-size: 14px; color: #2f605b; text-decoration: underline; text-underline-offset: 4px; }
+.album-resume { display: none; }
+.album-resume:not([hidden]) { display: inline-flex; flex-direction: column; align-items: flex-start; gap: 4px; max-width: 100%; }
+.album-intro nav .album-resume-link { padding: 8px 15px; border-radius: 9px; background: #315d60; color: white; font-weight: 600; text-decoration: none; }
+.album-intro nav .album-resume-link:hover { background: #24494b; }
+.album-resume small { color: #334c56; overflow-wrap: anywhere; }
+.album-resume small:empty { display: none; }
+.album-covers { display: grid; place-items: center; min-height: 300px; }
+.album-stack { position: relative; height: clamp(185px, 19vw, 250px); aspect-ratio: 2/3; }
+.album-stack img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; filter: drop-shadow(4px 9px 7px #264f5145); }
+.album-stack img:first-child { z-index: 3; transform: rotate(-5deg); }
+.album-stack img:nth-child(2) { z-index: 2; transform: translateX(46%) rotate(12deg) scale(.90); }
+.album-stack img:nth-child(3) { transform: translateX(-45%) rotate(-15deg) scale(.88); }
+.blue-album section { scroll-margin-top: 95px; padding: clamp(20px,3vw,38px); margin-top: 22px; background: rgba(255,255,255,var(--panel-opacity)); border: 1px solid var(--line); border-radius: 18px; }
+.blue-album h2 { font-size: clamp(21px, 3vw, 30px); margin: 0 0 22px; padding-bottom: 12px; border-bottom: 1px solid var(--rule); }
+.album-volumes { display: grid; grid-template-columns: repeat(auto-fill,minmax(145px,1fr)); gap: 24px 18px; list-style: none; margin: 0; padding: 0; }
+.album-volumes a { display: block; color: inherit; }
+.album-cover { display: grid; place-items: center; aspect-ratio: 3/4; background: #eef3f3; border-radius: 8px; padding: 9px; }
+.album-cover img { display: block; width: 100%; height: 100%; min-height: 0; object-fit: contain; filter: drop-shadow(1px 3px 3px #263e5026); }
+.album-volume-title { display: flex; align-items: center; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+.album-status { color: var(--muted-ink); font-size: 13px; }
+.album-status[data-state="在读"] { color: #146854; font-weight: 700; }
+.album-photos { display: grid; grid-template-columns: repeat(auto-fill,minmax(min(210px,100%),1fr)); gap: 16px; }
+.album-photos figure { margin: 0; padding: 8px; background: white; border: 1px solid var(--rule); }
+.album-photos img { width: 100%; aspect-ratio: 4/3; object-fit: cover; display: block; }
+.album-photos figcaption { padding: 8px 2px 0; font-size: 14px; }
+.album-notes a { display: grid; grid-template-columns: 90px 1fr auto; gap: 14px; align-items: baseline; color: var(--ink); padding: 14px 0; }
+.album-notes a + a { border-top: 1px solid var(--rule); }
+.album-notes time { font-size: 13px; color: var(--muted-ink); }
+.album-notes .album-note-preview {
+  display: flex;
+  align-items: center;
+  gap: clamp(12px, 3vw, 28px);
+  overflow-wrap: anywhere;
+}
+.album-note-preview img { width: clamp(78px, 22%, 168px); flex: none; aspect-ratio: 4/3; object-fit: cover; border-radius: 8px; }
+.album-note-preview h3 { margin: 5px 0; font-size: clamp(17px, 2.3vw, 25px); }
+.album-note-preview p { margin: 6px 0; max-width: 40em; }
+.album-note-preview span { font-size: 14px; color: #2f605b; text-decoration: underline; text-underline-offset: 3px; }
+@media(max-width: 650px) {
+  .blue-box-page { padding-top: 76px; }
+  .blue-album { margin: 8px auto 32px; }
+  .album-back { margin-bottom: 8px; }
+  .blue-album .album-hero {
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 4px 8px;
+    padding: 15px;
+    border-radius: 16px;
+  }
+  .album-intro { display: contents; }
+  .album-intro > * { grid-column: 1; }
+  .album-kicker { margin: 0; font-size: 10px; }
+  .blue-album h1 { font-size: clamp(24px, 6vw, 32px); }
+  .album-byline { margin: 2px 0; font-size: 12px; line-height: 1.5; }
+  .album-counts { gap: 12px; font-size: 13px; }
+  .album-counts b { font-size: 18px; }
+  .album-intro nav { grid-column: 1 / -1; grid-row: 5; gap: 2px 14px; margin-top: 3px; }
+  .album-intro nav a { padding: 5px 0; font-size: 13px; }
+  .album-artwork {
+    grid-column: 2;
+    grid-row: 1 / 5;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    width: clamp(85px, 25vw, 132px);
+  }
+  .album-covers { min-height: 0; }
+  .album-stack { height: clamp(58px, 17vw, 88px); }
+  .album-artwork .album-sketch { width: auto; height: 46px; object-fit: contain; align-self: center; }
+  .blue-album section { margin-top: 12px; padding: 14px; border-radius: 16px; }
+  .blue-album h2 { font-size: 20px; margin-bottom: 12px; padding-bottom: 7px; }
+  .album-volumes { grid-template-columns: repeat(3,minmax(0,1fr)); gap: 12px 8px; }
+  .album-cover { padding: 5px; }
+  .album-volume-title { margin-top: 4px; gap: 3px; font-size: 13px; }
+  .album-status { font-size: 12px; }
+  .album-photos { grid-template-columns: repeat(3,minmax(0,1fr)); gap: 8px; }
+  .album-photos figure { min-width: 0; padding: 3px; border-radius: 8px; }
+  .album-photos figure > a { display: block; }
+  .album-photos img { aspect-ratio: 1; border-radius: 5px; }
+  .album-photos figcaption { padding: 4px 2px 1px; font-size: 12px; line-height: 1.4; overflow-wrap: anywhere; }
+  .photo-series-title { display: none; }
+  .photo-volume-label { display: inline; }
+  .album-notes a { grid-template-columns: 1fr auto; gap: 3px; }
+  .album-notes time { grid-column: 1 / -1; }
+}
+@media(max-width: 359px) {
+  .album-volumes, .album-photos { grid-template-columns: repeat(2,minmax(0,1fr)); }
+}

@@ -1,0 +1,84 @@
+.mimosa-volume-page {
+  --wallpaper-wash: rgba(241, 247, 255, .25);
+  --volume-panel: rgba(255, 255, 255, .72);
+  background-color: #d5e2eb;
+  background-image: linear-gradient(var(--wallpaper-wash), var(--wallpaper-wash)), var(--volume-wallpaper);
+  background-size: cover;
+  background-position: center var(--volume-focus);
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+}
+
+.mimosa-volume-page :is(.collection-detail, .collection-photos, .reading-links, .related-books) {
+  background: var(--volume-panel);
+  border: 1px solid rgba(215, 227, 230, .85);
+  color: #203b49;
+}
+
+.mimosa-volume-page .collection-detail {
+  background: linear-gradient(100deg, rgba(255, 255, 255, .67) 15%, rgba(255, 255, 255, .83) 37%, rgba(248, 251, 255, .85));
+  -webkit-backdrop-filter: blur(3px);
+  backdrop-filter: blur(3px);
+}
+
+.mimosa-volume-page .detail-tags > :is(span:not(.collection-badge), [data-variant="regular"]) {
+  color: #435780;
+}
+
+.mimosa-volume-page .detail-directory li::marker { color: #465769; }
+
+.mimosa-volume-page .detail-directory button[aria-current] {
+  background: #dce7f1;
+  color: #254463;
+  font-weight: 600;
+  box-shadow: inset 3px 0 #587394;
+  padding-inline-start: .65em;
+}
+
+.mimosa-volume-page .related-books {
+  padding: clamp(20px, 3vw, 32px);
+  border-radius: 18px;
+}
+
+.mimosa-volume-page .related-grid .mini-book {
+  background: rgba(255, 255, 255, .55);
+}
+
+.mimosa-volume-page .book-back {
+  padding: 4px 11px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, .9);
+  color: #203b49;
+}
+
+.mimosa-volume-page :is(.detail-copy dt, .subtle-link, .reading-links a, .reading-links time) {
+  color: #38546a;
+}
+
+@media (max-width: 760px) {
+  .mimosa-volume-page { isolation: isolate; background-image: none; padding-top: 76px; }
+  .mimosa-volume-page::before {
+    content: ""; position: fixed; inset: 0; z-index: -1; pointer-events: none;
+    background: linear-gradient(var(--wallpaper-wash), var(--wallpaper-wash)), var(--volume-wallpaper) center var(--volume-focus) / cover no-repeat;
+  }
+  .mimosa-volume-page .collection-detail {
+    grid-template-columns: clamp(78px, 25vw, 156px) minmax(0, 1fr);
+    align-items: start; gap: 8px 14px; padding: clamp(14px, 4vw, 24px);
+  }
+  .collection-detail .detail-cover { grid-row: 1 / 4; width: 100%; margin: 0; }
+  .collection-detail .detail-copy { display: contents; }
+  .collection-detail .detail-copy > * { grid-column: 1 / -1; min-width: 0; }
+  .collection-detail .detail-copy :is(h1, .detail-tags, dl) { grid-column: 2; margin: 0; }
+  .collection-detail .detail-copy h1 { font-size: clamp(19px, 5vw, 26px); line-height: 1.35; }
+  .collection-detail .detail-tags { gap: 4px; }
+  .collection-detail .detail-tags > span { padding: 2px 7px; border-radius: 20px; font: inherit; font-size: 12px; }
+  .collection-detail .detail-copy dl { grid-template-columns: auto 1fr; gap: 3px 9px; font-size: 13px; }
+  .collection-detail [data-trial-reader] { margin: 8px 0 0; }
+  .collection-detail [data-open-reader] { width: 100%; min-height: 44px; white-space: normal; }
+  .collection-detail .detail-directory { grid-column: 1 / -1; margin-top: 10px; border: 0; padding: 0; }
+  .collection-detail .detail-directory ol { max-height: none; }
+  .collection-detail .detail-directory button { min-height: 44px; }
+}
+@media (max-width: 620px) {
+  .mimosa-volume-page .site-header:not(.is-scrolled) nav :is(a, .text-button) { color: var(--ink); text-shadow: none; }
+}

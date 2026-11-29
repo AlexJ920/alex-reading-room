@@ -4,11 +4,10 @@ const bookCards = [...document.querySelectorAll('.book-grid .book-card')];
 if (filterForm && bookCards.length) {
   const search = filterForm.querySelector('input[name="q"]');
   const tabs = [...filterForm.querySelectorAll('.filter-tab')];
-  const grid = document.querySelector('.book-grid');
   const result = document.createElement('p');
   result.className = 'results-label';
   result.setAttribute('role', 'status');
-  grid.before(result);
+  filterForm.after(result);
   const params = new URLSearchParams(location.search);
   let category = params.get('category') || '';
   const series = params.get('series') || '';

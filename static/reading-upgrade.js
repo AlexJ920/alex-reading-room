@@ -1,4 +1,54 @@
 (() => {
+  document.querySelectorAll('[data-series-order-form]').forEach(form => {
+    const list = form.querySelector('.series-order-list');
+    const original = [...list.children];
+    const status = form.querySelector('[data-series-order-status]');
+    const refresh = () => {
+      const rows = [...list.children];
+      rows.forEach((row, index) => {
+        row.querySelector('[name=position]').value = index + 1;
+        row.querySelector('[data-series-move=top]').disabled = index === 0;
+        row.querySelector('[data-series-move=up]').disabled = index === 0;
+        row.querySelector('[data-series-move=down]').disabled = index === rows.length - 1;
+      });
+      status.textContent = rows.some((row, index) => row !== original[index])
+        ? '顺序已调整，点击“保存系列顺序”后同步到主页。' : '当前为已保存的展示顺序。';
+    };
+    form.querySelectorAll('.series-order-actions').forEach(actions => { actions.hidden = false; });
+    list.addEventListener('click', event => {
+      const button = event.target.closest('[data-series-move]');
+      if (!button) return;
+      const row = button.closest('.series-order-row');
+      const direction = button.dataset.seriesMove;
+      if (direction === 'top') list.prepend(row);
+      if (direction === 'up' && row.previousElementSibling) row.previousElementSibling.before(row);
+      if (direction === 'down' && row.nextElementSibling) row.nextElementSibling.after(row);
+      refresh();
+      row.querySelector('[name=position]').focus();
+    });
+    const moveToPosition = event => {
+      const input = event.target.closest('[name=position]');
+      if (!input) return;
+      if (!input.checkValidity()) { input.reportValidity(); return; }
+      const row = input.closest('.series-order-row');
+      const remaining = [...list.children].filter(item => item !== row);
+      list.insertBefore(row, remaining[Number(input.value) - 1] || null);
+      refresh();
+    };
+    list.addEventListener('change', moveToPosition);
+    list.addEventListener('focusout', moveToPosition);
+    form.addEventListener('submit', () => {
+      if (document.activeElement?.matches('[name=position]')) {
+        moveToPosition({target: document.activeElement});
+      }
+    });
+    form.addEventListener('reset', event => {
+      event.preventDefault();
+      original.forEach(row => list.append(row));
+      refresh();
+    });
+    refresh();
+  });
   document.querySelectorAll('.sidebar-editor').forEach(form => {
     const picker = form.querySelector('[data-sidebar-picker]');
     const list = picker.querySelector('.sidebar-choices');
@@ -28,36 +78,51 @@
   const grid = document.querySelector('[data-public-shelf]');
   if (grid) {
     const cards = [...grid.children];
+    const seriesCards = [...cards].sort((left, right) =>
+      Number(left.dataset.seriesRank || 0) - Number(right.dataset.seriesRank || 0));
     const groups = new Map();
+    const albumEntries = new Map([...document.querySelectorAll('template[data-album-series]')]
+      .map(entry => [entry.dataset.albumSeries, entry]));
     cards.forEach(card => {
       const series = card.dataset.series;
-      if (series) groups.set(series, [...(groups.get(series) || []), card]);
+      if (!series) return;
+      if (!groups.has(series)) groups.set(series, []);
+      groups.get(series).push(card);
     });
+    const volumeNumber = card => Number(card.dataset.volume ?? Number.MAX_SAFE_INTEGER);
+    groups.forEach(volumes => volumes.sort((left, right) => volumeNumber(left) - volumeNumber(right)));
     const switcher = document.querySelector('.shelf-view-switch');
+    const depth = window.createDepthShelf?.(document.querySelector('.depth-shelf'), albumEntries);
+    const catalogHeading = document.querySelector('.shelf-catalog-heading');
+    const shelfOrder = [...seriesCards].sort((left, right) =>
+      Number(left.dataset.seriesRank) - Number(right.dataset.seriesRank)
+      || volumeNumber(left) - volumeNumber(right));
     let mode = 'series';
-    const render = () => {
+    const renderCatalog = () => {
+      switcher.querySelectorAll('button').forEach(item =>
+        item.setAttribute('aria-pressed', String(item.dataset.shelfView === mode)));
       grid.replaceChildren();
       const displayed = new Set();
-      cards.forEach(card => {
+      (mode === 'series' ? seriesCards : cards).forEach(card => {
         const name = card.dataset.series;
-        const members = groups.get(name) || [];
-        if (mode === 'books' || !name) { grid.append(card); return; }
+        if (mode !== 'series' || !name) { grid.append(card); return; }
         if (displayed.has(name)) return;
         displayed.add(name);
-        const visible = members.filter(item => item.style.display !== 'none');
+        const volumes = groups.get(name);
+        const visible = volumes.filter(item => item.style.display !== 'none');
         if (!visible.length) return;
-        const group = document.createElement('details');
-        group.className = 'series-group';
-        const summary = document.createElement('summary');
-        const cover = visible[0].querySelector('.book-cover').cloneNode(true);
+        const featured = volumes.find(item => item.hasAttribute('data-collection-cover'))
+          || visible.find(item => item.querySelector('.book-cover img'))
+          || visible[0];
+        const cover = featured.querySelector('.book-cover').cloneNode(true);
         cover.classList.add('series-cover');
         cover.querySelector('.reading-label')?.remove();
-        const total = Number(card.dataset.seriesTotal) || members.length;
+        const total = Number(card.dataset.seriesTotal) || volumes.length;
         const finished = Number(card.dataset.seriesFinished) || 0;
         const badge = document.createElement('span');
         badge.className = 'reading-label';
-        badge.textContent = `${total} 本`;
-        cover.append(badge); summary.append(cover);
+        badge.textContent = `${total} 卷`;
+        cover.append(badge);
         const copy = document.createElement('div');
         copy.className = 'series-info';
         const title = document.createElement('h3'); title.textContent = name;
@@ -73,25 +138,53 @@
           cost.textContent = card.dataset.seriesCost;
           stats.append(cost);
         }
-        const action = document.createElement('span'); action.className = 'series-action'; action.textContent = '查看各卷';
-        copy.append(title,stats,action); summary.append(copy);
         const inner = document.createElement('div'); inner.className = 'book-grid series-books';
-        members.forEach(item => inner.append(item));
-        group.append(summary,inner); grid.append(group);
-        if (document.querySelector('.search-field input')?.value.trim()
-            || new URLSearchParams(location.search).get('series')) group.open = true;
+        volumes.forEach(item => inner.append(item));
+        const expanded = Boolean(document.querySelector('.search-field input')?.value.trim()
+            || new URLSearchParams(location.search).get('series'));
+        const group = document.createElement('article');
+        group.className = 'series-group';
+        copy.append(title, stats);
+        const actions = albumEntries.get(name).content.firstElementChild.cloneNode(true);
+        const albumLink = actions.querySelector('a');
+        const coverLink = albumLink.cloneNode(false);
+        coverLink.className = 'album-card-cover';
+        coverLink.setAttribute('aria-label', '进入《' + name + '》收藏册');
+        coverLink.append(cover);
+        const titleLink = albumLink.cloneNode(false);
+        titleLink.textContent = name;
+        title.replaceChildren(titleLink);
+
+        const toggle = actions.querySelector('button');
+        inner.id = toggle.getAttribute('aria-controls');
+        const showVolumes = open => {
+          inner.hidden = !open;
+          toggle.setAttribute('aria-expanded', String(open));
+          toggle.textContent = open ? '收起各卷 ↑' : '展开各卷 ↓';
+        };
+        toggle.addEventListener('click', () => showVolumes(inner.hidden));
+        showVolumes(expanded);
+        copy.append(actions);
+        group.append(coverLink, copy, inner);
+        grid.append(group);
       });
     };
-    if (groups.size) {
+    if (cards.length) {
+      const renderShelf = () => {
+        const visible = shelfOrder.filter(item => item.style.display !== 'none');
+        depth?.update(visible);
+        catalogHeading.hidden = !visible.length;
+        renderCatalog();
+      };
+      catalogHeading.append(switcher);
       switcher.hidden = false;
       switcher.addEventListener('click', event => {
         const button = event.target.closest('[data-shelf-view]'); if (!button) return;
         mode = button.dataset.shelfView;
-        switcher.querySelectorAll('button').forEach(item => item.setAttribute('aria-pressed', String(item === button)));
-        render();
+        renderCatalog();
       });
-      window.addEventListener('shelf-filtered',render);
-      render();
+      window.addEventListener('shelf-filtered', renderShelf);
+      renderShelf();
     }
   }
   const photos = [...document.querySelectorAll('[data-lightbox]')];
