@@ -6,19 +6,25 @@
   <meta name="theme-color" content="#f7f6f0">
   <meta name="description" content="Alex 的个人书屋，记录喜欢的轻小说、漫画与阅读随笔。">
   <title>Alex书屋</title>
-  <link rel="icon" href="static/site-icon-v3.png" type="image/png">
+  <link rel="icon" href="static/site-favicon-48.png" type="image/png">
   <link rel="stylesheet" href="static/style.css">
-  <link rel="stylesheet" href="static/fuwari-inspired.css?v=shared-book-cover-1">
-  <script defer src="static/app.js?v=book-order-2"></script>
-  <link rel="stylesheet" href="static/reading-upgrade.css?v=shelf-cost-1">
-  <script defer src="static/reading-upgrade.js?v=shelf-cost-1"></script>
-  <script defer src="static/pages-filter.js?v=series-1"></script>
+  <link rel="stylesheet" href="static/fuwari-inspired.css?v=shared-nav-1">
+  <link rel="stylesheet" href="static/glass-navigation.css">
+  <script defer src="static/app.js?v=cost-selection-1"></script>
+  <link rel="stylesheet" href="static/reading-upgrade.css?v=detail-tags-1">
+  
+  <link rel="stylesheet" href="static/depth-shelf.css?v=touch-1">
+  <script defer src="static/depth-shelf.js?v=touch-1"></script>
+  
+  <script defer src="static/reading-upgrade.js?v=touch-1"></script>
+  
+  <script defer src="static/pages-filter.js?v=catalog-1"></script>
 </head>
 <body class="home-page ">
   <a class="skip-link" href="#main">跳到主要内容</a>
   <header class="site-header">
     <div class="container header-inner">
-      <a class="brand" href="index.html"><img src="static/site-icon-v3.png" width="36" height="36" alt=""><span>Alex<span class="brand-light">书屋</span></span></a>
+      <a class="brand" href="index.html"><img src="static/site-avatar-108.png" width="36" height="36" alt=""><span>Alex<span class="brand-light">书屋</span></span></a>
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="展开导航菜单"><span></span><span></span><span></span></button>
       <nav id="site-nav" aria-label="主导航">
         <a class="active" href="index.html">已购书籍</a>
@@ -42,45 +48,77 @@
 
 <div class="home-shell">
   <div class="home-sidebar"><aside class="author-card" aria-label="关于博主 Alex">
-    <img class="author-avatar" src="site-images/b26349e416124d58b7801cba27cb272f.jpg" width="112" height="112" alt="Alex书屋头像">
+    <img class="author-avatar" src="site-previews/b26349e416124d58b7801cba27cb272f.jpg.jpg" width="112" height="112" alt="Alex书屋头像">
     <h2>Alex</h2>
     <p>你好，我是 Alex。喜欢收藏轻小说和漫画，也在这里记录阅读日常。</p>
     <a class="github-button" href="https://github.com/AlexJ920" target="_blank" rel="noopener noreferrer" aria-label="访问 Alex 的 GitHub 主页">GitHub 主页 <span aria-hidden="true">↗</span></a>
   </aside>
   
+  
+  
   <section class="sidebar-reading" data-section="reading" aria-label="正在读"><span class="eyebrow">CURRENTLY READING</span><h2>正在读</h2>
   
-  <a class="mini-book" href="books/58.html">
-    <img src="uploads/1f3a66fbd8604c729b52963359d73fc6.jpg" alt="" width="44" height="62" loading="lazy">
-    <span><strong>青春之箱 第14卷（首限）</strong><small>在读</small></span>
+  <a class="mini-book" href="books/4.html">
+    <img src="uploads/e36b0ae6630e4fada01b3ac3176a2d91.jpg" alt="" width="44" height="62" loading="lazy">
+    
+    
+    <span class="mini-copy"><strong><span class="mini-name">银荆的告白</span><span class="mini-volume"> 第5卷 <span class="mini-edition">（首限）</span></span></strong><small>在读</small></span>
   </a></section>
+  
+  
+  <section class="sidebar-reading" data-section="journal" aria-labelledby="latest-note-heading">
+    <span class="eyebrow">LATEST JOURNAL ENTRY</span><h2 id="latest-note-heading">最新随笔</h2>
+    <a class="latest-note" href="articles/6.html" aria-label="阅读《温柔的告别与自我救赎》">
+      <time datetime="2026-11-24">2026-11-24</time>
+      <h3>温柔的告别与自我救赎</h3>
+      
+      <div class="latest-note-photos" data-count="4">
+        <img src="article-previews/180e8b5a9a34490ea0a28a6f244f6423.jpg.jpg" alt="" loading="lazy"><img src="article-previews/01433420b3824b69bf31fedc7fd1766a.jpg.jpg" alt="" loading="lazy"><img src="article-previews/c75521fbf2af4619a3ca75e6be468df1.jpg.jpg" alt="" loading="lazy"><img src="article-previews/019224a29c1443498dbd12700cc39e0a.jpg.jpg" alt="" loading="lazy">
+      </div>
+      <span class="latest-note-read">查看随笔 →</span>
+    </a>
+  </section>
+  
   
   <section class="sidebar-reading" data-section="recent" aria-label="最近入架"><span class="eyebrow">NEW ON MY SHELF</span><h2>最近入架</h2>
   
   <a class="mini-book" href="books/4.html">
     <img src="uploads/e36b0ae6630e4fada01b3ac3176a2d91.jpg" alt="" width="44" height="62" loading="lazy">
-    <span><strong>银荆的告白 第5卷（首限）</strong><small>2026-11-13 入架</small></span>
+    
+    
+    <span class="mini-copy"><strong><span class="mini-name">银荆的告白</span><span class="mini-volume"> 第5卷 <span class="mini-edition">（首限）</span></span></strong><small>2026-11-13 入架</small></span>
   </a><a class="mini-book" href="books/3.html">
     <img src="uploads/0bbd569ce0db4405b7fdc10696a445ff.jpg" alt="" width="44" height="62" loading="lazy">
-    <span><strong>银荆的告白 第4卷（普版）</strong><small>2026-11-13 入架</small></span>
+    
+    
+    <span class="mini-copy"><strong><span class="mini-name">银荆的告白</span><span class="mini-volume"> 第4卷 <span class="mini-edition">（普版）</span></span></strong><small>2026-11-13 入架</small></span>
   </a><a class="mini-book" href="books/2.html">
     <img src="uploads/3a5625b5eb5e48219915a0ab80cfe3c3.jpg" alt="" width="44" height="62" loading="lazy">
-    <span><strong>银荆的告白 第3卷（普版）</strong><small>2026-11-13 入架</small></span>
+    
+    
+    <span class="mini-copy"><strong><span class="mini-name">银荆的告白</span><span class="mini-volume"> 第3卷 <span class="mini-edition">（普版）</span></span></strong><small>2026-11-13 入架</small></span>
   </a></section>
   </div>
+  <section class="hero hero-illustrated">
+    <img class="hero-card-background" src="static/hero-cyber-reading.png" alt="" aria-hidden="true" width="2086" height="859">
+    <div class="hero-copy">
+      <span class="eyebrow">ALEX'S READING ROOM</span><h1>Alex 的赛博书屋</h1>
+      <p>这里记录我与每一本书的故事。</p>
+      <div class="hero-actions">
+        <a class="hero-link" href="#shelf">逛书架 <span aria-hidden="true">↓</span></a>
+        <a class="hero-link hero-latest-link" href="articles/6.html">读最新随笔 <span aria-hidden="true">→</span></a>
+      </div>
+    </div>
+  </section>
   <div class="home-content">
-    <section class="hero hero-illustrated">
-      <img class="hero-card-background" src="static/hero-cyber-reading.png" alt="" aria-hidden="true" width="2086" height="859">
-      <div class="hero-copy"><span class="eyebrow">ALEX'S READING ROOM</span><h1>Alex 的赛博书屋</h1><p>这里记录我与每一本书的故事。</p><a class="hero-link" href="#shelf">一起逛逛书架 <span aria-hidden="true">↓</span></a></div>
-    </section>
 
 <section id="shelf" class="shelf-section" aria-labelledby="shelf-title">
   <div class="section-title shelf-title">
     <div>
       <span class="eyebrow">PURCHASED BOOKS</span>
       <div class="shelf-heading-line">
-        <h2 id="shelf-title">已购书籍 <span class="count">62 本</span></h2>
-        <span class="shelf-total-cost">总花费 ¥2228.45</span>
+        <h2 id="shelf-title">已购书籍 <span class="count">65 本</span></h2>
+        
       </div>
     </div>
     <span class="muted">每一本，都有一个相遇的理由。</span>
@@ -92,26 +130,194 @@
     </div>
     <div class="search-field"><input type="search" name="q" value="" placeholder="搜索书名…" aria-label="搜索书名"><button type="submit" name="category" value="" aria-label="开始搜索">搜索</button></div>
     
-    <div class="shelf-view-switch" role="group" aria-label="书架展示方式" hidden><button type="button" data-shelf-view="series" aria-pressed="true">按系列查看</button><button type="button" data-shelf-view="books" aria-pressed="false">逐本查看</button></div>
+    <div class="shelf-view-switch" role="group" aria-label="藏书目录展示方式" hidden><button type="button" data-shelf-view="series" aria-pressed="true" aria-controls="shelf-catalog">按系列查看</button><button type="button" data-shelf-view="books" aria-pressed="false" aria-controls="shelf-catalog">逐本查看</button></div>
   </form>
   
   
   
-  <div class="book-grid" data-public-shelf>
+  <template data-album-series="与猫相邻尚不识恋">
+    <div class="album-card-actions">
+      <a href="albums/77e3d494ebacbb3550b038b8.html">进入收藏册 →</a>
+      <button type="button" aria-controls="album-volumes-1" aria-expanded="false">展开各卷 ↓</button>
+    </div>
+  </template>
+  
+  <template data-album-series="伪恋">
+    <div class="album-card-actions">
+      <a href="albums/76b6489d1b21df7526fe6499.html">进入收藏册 →</a>
+      <button type="button" aria-controls="album-volumes-2" aria-expanded="false">展开各卷 ↓</button>
+    </div>
+  </template>
+  
+  <template data-album-series="坂本日常">
+    <div class="album-card-actions">
+      <a href="albums/84c386ab80e1595f42696e16.html">进入收藏册 →</a>
+      <button type="button" aria-controls="album-volumes-3" aria-expanded="false">展开各卷 ↓</button>
+    </div>
+  </template>
+  
+  <template data-album-series="婚姻剧毒">
+    <div class="album-card-actions">
+      <a href="albums/4d674f8356786c8196da8d88.html">进入收藏册 →</a>
+      <button type="button" aria-controls="album-volumes-4" aria-expanded="false">展开各卷 ↓</button>
+    </div>
+  </template>
+  
+  <template data-album-series="恋人不行">
+    <div class="album-card-actions">
+      <a href="albums/d72406730e5eaa9d8a48e5cd.html">进入收藏册 →</a>
+      <button type="button" aria-controls="album-volumes-5" aria-expanded="false">展开各卷 ↓</button>
+    </div>
+  </template>
+  
+  <template data-album-series="放学后，我将变成你">
+    <div class="album-card-actions">
+      <a href="albums/7e08cbc64e8819f28e45e6f1.html">进入收藏册 →</a>
+      <button type="button" aria-controls="album-volumes-6" aria-expanded="false">展开各卷 ↓</button>
+    </div>
+  </template>
+  
+  <template data-album-series="正相反的你与我">
+    <div class="album-card-actions">
+      <a href="albums/e6f9d249c8d9caa18fb706d4.html">进入收藏册 →</a>
+      <button type="button" aria-controls="album-volumes-7" aria-expanded="false">展开各卷 ↓</button>
+    </div>
+  </template>
+  
+  <template data-album-series="玩玩的恋爱关系">
+    <div class="album-card-actions">
+      <a href="albums/2a92ccb232d43accde50b86b.html">进入收藏册 →</a>
+      <button type="button" aria-controls="album-volumes-8" aria-expanded="false">展开各卷 ↓</button>
+    </div>
+  </template>
+  
+  <template data-album-series="花熏凛然">
+    <div class="album-card-actions">
+      <a href="albums/e2288268c7a17c069e8d4d4e.html">进入收藏册 →</a>
+      <button type="button" aria-controls="album-volumes-9" aria-expanded="false">展开各卷 ↓</button>
+    </div>
+  </template>
+  
+  <template data-album-series="败北女角太多了！">
+    <div class="album-card-actions">
+      <a href="albums/440ed05740d8a0cce927fcc2.html">进入收藏册 →</a>
+      <button type="button" aria-controls="album-volumes-10" aria-expanded="false">展开各卷 ↓</button>
+    </div>
+  </template>
+  
+  <template data-album-series="败犬女主太多了！">
+    <div class="album-card-actions">
+      <a href="albums/d14c0c9b4d428222a76dccbc.html">进入收藏册 →</a>
+      <button type="button" aria-controls="album-volumes-11" aria-expanded="false">展开各卷 ↓</button>
+    </div>
+  </template>
+  
+  <template data-album-series="这里是终末停滞委员会">
+    <div class="album-card-actions">
+      <a href="albums/73d0f33f72d115b18c6ddba0.html">进入收藏册 →</a>
+      <button type="button" aria-controls="album-volumes-12" aria-expanded="false">展开各卷 ↓</button>
+    </div>
+  </template>
+  
+  <template data-album-series="邻家天使">
+    <div class="album-card-actions">
+      <a href="albums/d7cc507f96a778cc7c808ce8.html">进入收藏册 →</a>
+      <button type="button" aria-controls="album-volumes-13" aria-expanded="false">展开各卷 ↓</button>
+    </div>
+  </template>
+  
+  <template data-album-series="金牌得主">
+    <div class="album-card-actions">
+      <a href="albums/be44146a3b81744c680aa7a0.html">进入收藏册 →</a>
+      <button type="button" aria-controls="album-volumes-14" aria-expanded="false">展开各卷 ↓</button>
+    </div>
+  </template>
+  
+  <template data-album-series="银荆的告白">
+    <div class="album-card-actions">
+      <a href="albums/0defe76c5fb15256d91ddcf1.html">进入收藏册 →</a>
+      <button type="button" aria-controls="album-volumes-15" aria-expanded="false">展开各卷 ↓</button>
+    </div>
+  </template>
+  
+  <template data-album-series="青春之箱">
+    <div class="album-card-actions">
+      <a href="blue-box.html">进入收藏册 →</a>
+      <button type="button" aria-controls="album-volumes-16" aria-expanded="false">展开各卷 ↓</button>
+    </div>
+  </template>
+  
+  <template data-album-series="魔女与使魔">
+    <div class="album-card-actions">
+      <a href="albums/e785e49d26d8198ea58f4fc6.html">进入收藏册 →</a>
+      <button type="button" aria-controls="album-volumes-17" aria-expanded="false">展开各卷 ↓</button>
+    </div>
+  </template>
+  
+  
+  
+  <section class="depth-shelf" aria-label="立体书架" hidden>
+    <div class="depth-stage" tabindex="0" role="group" aria-label="浏览书脊，用左右方向键选书，回车查看">
+      <div class="depth-track"></div>
+    </div>
+    <div class="depth-caption">
+      <div class="depth-selection" aria-live="polite" aria-atomic="true">
+        <h3><a class="depth-title"></a></h3>
+        <div class="depth-details"><span class="depth-meta"></span><a class="depth-album">进入收藏册 ↗</a></div>
+      </div>
+      <div class="depth-controls">
+        <button type="button" data-step="-1" aria-label="上一本">←</button>
+        <span class="depth-counter"></span>
+        <button type="button" data-step="1" aria-label="下一本">→</button>
+      </div>
+    </div>
+  </section>
+  <div class="shelf-catalog-heading" hidden><h3>藏书目录</h3></div>
+  
+  <div class="book-grid" id="shelf-catalog" data-public-shelf>
     
     
     
-    <article class="book-card" data-series="银荆的告白" data-series-total="4" data-series-finished="0" data-series-cost="合计 ¥288.68">
+    
+    <article class="book-card" data-series="银荆的告白" data-series-rank="0" data-series-total="5" data-series-finished="4" data-volume="1">
+      <a class="book-cover-link" href="books/65.html" aria-label="查看《银荆的告白 第1卷（普版）》详情">
+      <div class="book-cover">
+        <img src="uploads/efd5ccdfef014e909cc3a0b3573734e4.jpg" alt="《银荆的告白 第1卷（普版）》封面" loading="lazy" width="300" height="400">
+        
+        <span class="category-label">轻小说</span>
+        <span class="reading-label">已读</span>
+      </div>
+      </a>
+      <div class="book-info"><a class="book-title-link" href="books/65.html"><h3>银荆的告白 第1卷<span hidden>（普版）</span></h3></a>
+        <span class="volume-status" data-status="已读">已读</span>
+        <span class="collection-badge" data-variant="regular">普版</span>
+        
+        <div class="book-details">
+          <span class="edition-label">台版</span>
+          <div class="book-credits"><span>作者：八目迷</span><span>出版社：东立</span></div>
+        </div>
+        
+        
+        <div class="book-meta"><span>2026-11-19 入架</span><span class="price">¥63.68</span></div>
+        
+      </div>
+    </article>
+    
+    
+    
+    
+    <article class="book-card" data-series="银荆的告白" data-series-rank="0" data-series-total="5" data-series-finished="4" data-volume="2">
       <a class="book-cover-link" href="books/1.html" aria-label="查看《银荆的告白 第2卷（普版）》详情">
       <div class="book-cover">
         <img src="uploads/45ccc4ee596c4a339624358ea999977d.jpg" alt="《银荆的告白 第2卷（普版）》封面" loading="lazy" width="300" height="400">
         
         <span class="category-label">轻小说</span>
-        <span class="reading-label">在读</span>
+        <span class="reading-label">已读</span>
       </div>
       </a>
-      <div class="book-info"><a class="book-title-link" href="books/1.html"><h3>银荆的告白 第2卷（普版）</h3></a>
-        <span class="volume-status" data-status="在读">在读</span>
+      <div class="book-info"><a class="book-title-link" href="books/1.html"><h3>银荆的告白 第2卷<span hidden>（普版）</span></h3></a>
+        <span class="volume-status" data-status="已读">已读</span>
+        <span class="collection-badge" data-variant="regular">普版</span>
         
         <div class="book-details">
           <span class="edition-label">台版</span>
@@ -126,17 +332,19 @@
     
     
     
-    <article class="book-card" data-series="银荆的告白" data-series-total="4" data-series-finished="0" data-series-cost="合计 ¥288.68">
+    
+    <article class="book-card" data-series="银荆的告白" data-series-rank="0" data-series-total="5" data-series-finished="4" data-volume="3">
       <a class="book-cover-link" href="books/2.html" aria-label="查看《银荆的告白 第3卷（普版）》详情">
       <div class="book-cover">
         <img src="uploads/3a5625b5eb5e48219915a0ab80cfe3c3.jpg" alt="《银荆的告白 第3卷（普版）》封面" loading="lazy" width="300" height="400">
         
         <span class="category-label">轻小说</span>
-        <span class="reading-label">待读</span>
+        <span class="reading-label">已读</span>
       </div>
       </a>
-      <div class="book-info"><a class="book-title-link" href="books/2.html"><h3>银荆的告白 第3卷（普版）</h3></a>
-        <span class="volume-status" data-status="待读">待读</span>
+      <div class="book-info"><a class="book-title-link" href="books/2.html"><h3>银荆的告白 第3卷<span hidden>（普版）</span></h3></a>
+        <span class="volume-status" data-status="已读">已读</span>
+        <span class="collection-badge" data-variant="regular">普版</span>
         
         <div class="book-details">
           <span class="edition-label">台版</span>
@@ -151,17 +359,19 @@
     
     
     
-    <article class="book-card" data-series="银荆的告白" data-series-total="4" data-series-finished="0" data-series-cost="合计 ¥288.68">
+    
+    <article class="book-card" data-series="银荆的告白" data-series-rank="0" data-series-total="5" data-series-finished="4" data-volume="4">
       <a class="book-cover-link" href="books/3.html" aria-label="查看《银荆的告白 第4卷（普版）》详情">
       <div class="book-cover">
         <img src="uploads/0bbd569ce0db4405b7fdc10696a445ff.jpg" alt="《银荆的告白 第4卷（普版）》封面" loading="lazy" width="300" height="400">
         
         <span class="category-label">轻小说</span>
-        <span class="reading-label">待读</span>
+        <span class="reading-label">已读</span>
       </div>
       </a>
-      <div class="book-info"><a class="book-title-link" href="books/3.html"><h3>银荆的告白 第4卷（普版）</h3></a>
-        <span class="volume-status" data-status="待读">待读</span>
+      <div class="book-info"><a class="book-title-link" href="books/3.html"><h3>银荆的告白 第4卷<span hidden>（普版）</span></h3></a>
+        <span class="volume-status" data-status="已读">已读</span>
+        <span class="collection-badge" data-variant="regular">普版</span>
         
         <div class="book-details">
           <span class="edition-label">台版</span>
@@ -176,17 +386,19 @@
     
     
     
-    <article class="book-card" data-series="银荆的告白" data-series-total="4" data-series-finished="0" data-series-cost="合计 ¥288.68">
+    
+    <article class="book-card" data-series="银荆的告白" data-series-rank="0" data-series-total="5" data-series-finished="4" data-volume="5">
       <a class="book-cover-link" href="books/4.html" aria-label="查看《银荆的告白 第5卷（首限）》详情">
       <div class="book-cover">
         <img src="uploads/e36b0ae6630e4fada01b3ac3176a2d91.jpg" alt="《银荆的告白 第5卷（首限）》封面" loading="lazy" width="300" height="400">
         
         <span class="category-label">轻小说</span>
-        <span class="reading-label">待读</span>
+        <span class="reading-label">在读</span>
       </div>
       </a>
-      <div class="book-info"><a class="book-title-link" href="books/4.html"><h3>银荆的告白 第5卷（首限）</h3></a>
-        <span class="volume-status" data-status="待读">待读</span>
+      <div class="book-info"><a class="book-title-link" href="books/4.html"><h3>银荆的告白 第5卷<span hidden>（首限）</span></h3></a>
+        <span class="volume-status" data-status="在读">在读</span>
+        <span class="collection-badge" data-variant="limited">首限</span>
         
         <div class="book-details">
           <span class="edition-label">台版</span>
@@ -201,7 +413,62 @@
     
     
     
-    <article class="book-card" data-series="败北女角太多了！" data-series-total="5" data-series-finished="5" data-series-cost="合计 ¥198.40">
+    
+    <article class="book-card" data-series="放学后，我将变成你" data-series-rank="16" data-series-total="2" data-series-finished="2" data-volume="1">
+      <a class="book-cover-link" href="books/63.html" aria-label="查看《放学后，我将变成你 第1卷（首刷）》详情">
+      <div class="book-cover">
+        <img src="uploads/5a76906e4dda4c91aa983c755ec1f500.jpg" alt="《放学后，我将变成你 第1卷（首刷）》封面" loading="lazy" width="300" height="400">
+        
+        <span class="category-label">漫画</span>
+        <span class="reading-label">已读</span>
+      </div>
+      </a>
+      <div class="book-info"><a class="book-title-link" href="books/63.html"><h3>放学后，我将变成你 第1卷<span hidden>（首刷）</span></h3></a>
+        <span class="volume-status" data-status="已读">已读</span>
+        <span class="collection-badge" data-variant="first-print">首刷</span>
+        
+        <div class="book-details">
+          <span class="edition-label">台版</span>
+          <div class="book-credits"><span>作者：多喜れい</span><span>出版社：角川</span></div>
+        </div>
+        
+        
+        <div class="book-meta"><span>2026-11-19 入架</span><span class="price">¥33.60</span></div>
+        
+      </div>
+    </article>
+    
+    
+    
+    
+    <article class="book-card" data-series="放学后，我将变成你" data-series-rank="16" data-series-total="2" data-series-finished="2" data-volume="2">
+      <a class="book-cover-link" href="books/64.html" aria-label="查看《放学后，我将变成你 第2卷（首刷）》详情">
+      <div class="book-cover">
+        <img src="uploads/90f9232b3c2e426badf1f8debe754ed3.jpg" alt="《放学后，我将变成你 第2卷（首刷）》封面" loading="lazy" width="300" height="400">
+        
+        <span class="category-label">漫画</span>
+        <span class="reading-label">已读</span>
+      </div>
+      </a>
+      <div class="book-info"><a class="book-title-link" href="books/64.html"><h3>放学后，我将变成你 第2卷<span hidden>（首刷）</span></h3></a>
+        <span class="volume-status" data-status="已读">已读</span>
+        <span class="collection-badge" data-variant="first-print">首刷</span>
+        
+        <div class="book-details">
+          <span class="edition-label">台版</span>
+          <div class="book-credits"><span>作者：多喜れい</span><span>出版社：角川</span></div>
+        </div>
+        
+        
+        <div class="book-meta"><span>2026-11-19 入架</span><span class="price">¥33.60</span></div>
+        
+      </div>
+    </article>
+    
+    
+    
+    
+    <article class="book-card" data-series="败北女角太多了！" data-series-rank="2" data-series-total="5" data-series-finished="5" data-volume="1">
       <a class="book-cover-link" href="books/38.html" aria-label="查看《败北女角太多了！ 第1卷（首限）》详情">
       <div class="book-cover">
         <img src="uploads/40bddebf05144172990845ebb9377bba.jpg" alt="《败北女角太多了！ 第1卷（首限）》封面" loading="lazy" width="300" height="400">
@@ -210,8 +477,9 @@
         <span class="reading-label">已读</span>
       </div>
       </a>
-      <div class="book-info"><a class="book-title-link" href="books/38.html"><h3>败北女角太多了！ 第1卷（首限）</h3></a>
+      <div class="book-info"><a class="book-title-link" href="books/38.html"><h3>败北女角太多了！ 第1卷<span hidden>（首限）</span></h3></a>
         <span class="volume-status" data-status="已读">已读</span>
+        <span class="collection-badge" data-variant="limited">首限</span>
         
         <div class="book-details">
           <span class="edition-label">台版</span>
@@ -226,7 +494,8 @@
     
     
     
-    <article class="book-card" data-series="败北女角太多了！" data-series-total="5" data-series-finished="5" data-series-cost="合计 ¥198.40">
+    
+    <article class="book-card" data-series="败北女角太多了！" data-series-rank="2" data-series-total="5" data-series-finished="5" data-volume="2">
       <a class="book-cover-link" href="books/39.html" aria-label="查看《败北女角太多了！ 第2卷（首限）》详情">
       <div class="book-cover">
         <img src="uploads/f0369058cd1e47469ac206d9dda86a12.jpg" alt="《败北女角太多了！ 第2卷（首限）》封面" loading="lazy" width="300" height="400">
@@ -235,8 +504,9 @@
         <span class="reading-label">已读</span>
       </div>
       </a>
-      <div class="book-info"><a class="book-title-link" href="books/39.html"><h3>败北女角太多了！ 第2卷（首限）</h3></a>
+      <div class="book-info"><a class="book-title-link" href="books/39.html"><h3>败北女角太多了！ 第2卷<span hidden>（首限）</span></h3></a>
         <span class="volume-status" data-status="已读">已读</span>
+        <span class="collection-badge" data-variant="limited">首限</span>
         
         <div class="book-details">
           <span class="edition-label">台版</span>
@@ -251,7 +521,8 @@
     
     
     
-    <article class="book-card" data-series="败北女角太多了！" data-series-total="5" data-series-finished="5" data-series-cost="合计 ¥198.40">
+    
+    <article class="book-card" data-series="败北女角太多了！" data-series-rank="2" data-series-total="5" data-series-finished="5" data-volume="3">
       <a class="book-cover-link" href="books/40.html" aria-label="查看《败北女角太多了！ 第3卷（首限）》详情">
       <div class="book-cover">
         <img src="uploads/99816e1dc35e464dad356be58308771a.jpg" alt="《败北女角太多了！ 第3卷（首限）》封面" loading="lazy" width="300" height="400">
@@ -260,8 +531,9 @@
         <span class="reading-label">已读</span>
       </div>
       </a>
-      <div class="book-info"><a class="book-title-link" href="books/40.html"><h3>败北女角太多了！ 第3卷（首限）</h3></a>
+      <div class="book-info"><a class="book-title-link" href="books/40.html"><h3>败北女角太多了！ 第3卷<span hidden>（首限）</span></h3></a>
         <span class="volume-status" data-status="已读">已读</span>
+        <span class="collection-badge" data-variant="limited">首限</span>
         
         <div class="book-details">
           <span class="edition-label">台版</span>
@@ -276,7 +548,8 @@
     
     
     
-    <article class="book-card" data-series="败北女角太多了！" data-series-total="5" data-series-finished="5" data-series-cost="合计 ¥198.40">
+    
+    <article class="book-card" data-series="败北女角太多了！" data-series-rank="2" data-series-total="5" data-series-finished="5" data-volume="4">
       <a class="book-cover-link" href="books/41.html" aria-label="查看《败北女角太多了！ 第4卷（普版）》详情">
       <div class="book-cover">
         <img src="uploads/4627472939f84e0c8ceff1c2c4f5a15a.jpg" alt="《败北女角太多了！ 第4卷（普版）》封面" loading="lazy" width="300" height="400">
@@ -285,8 +558,9 @@
         <span class="reading-label">已读</span>
       </div>
       </a>
-      <div class="book-info"><a class="book-title-link" href="books/41.html"><h3>败北女角太多了！ 第4卷（普版）</h3></a>
+      <div class="book-info"><a class="book-title-link" href="books/41.html"><h3>败北女角太多了！ 第4卷<span hidden>（普版）</span></h3></a>
         <span class="volume-status" data-status="已读">已读</span>
+        <span class="collection-badge" data-variant="regular">普版</span>
         
         <div class="book-details">
           <span class="edition-label">台版</span>
@@ -301,7 +575,8 @@
     
     
     
-    <article class="book-card" data-series="败北女角太多了！" data-series-total="5" data-series-finished="5" data-series-cost="合计 ¥198.40">
+    
+    <article class="book-card" data-series="败北女角太多了！" data-series-rank="2" data-series-total="5" data-series-finished="5" data-volume="5">
       <a class="book-cover-link" href="books/42.html" aria-label="查看《败北女角太多了！ 第5卷（普版）》详情">
       <div class="book-cover">
         <img src="uploads/5aa1a89b24664a538f218596bcdc74bf.jpg" alt="《败北女角太多了！ 第5卷（普版）》封面" loading="lazy" width="300" height="400">
@@ -310,8 +585,9 @@
         <span class="reading-label">已读</span>
       </div>
       </a>
-      <div class="book-info"><a class="book-title-link" href="books/42.html"><h3>败北女角太多了！ 第5卷（普版）</h3></a>
+      <div class="book-info"><a class="book-title-link" href="books/42.html"><h3>败北女角太多了！ 第5卷<span hidden>（普版）</span></h3></a>
         <span class="volume-status" data-status="已读">已读</span>
+        <span class="collection-badge" data-variant="regular">普版</span>
         
         <div class="book-details">
           <span class="edition-label">台版</span>
@@ -326,7 +602,8 @@
     
     
     
-    <article class="book-card" data-series="败犬女主太多了！" data-series-total="2" data-series-finished="2" data-series-cost="合计 ¥170.00">
+    
+    <article class="book-card" data-series="败犬女主太多了！" data-series-rank="4" data-series-total="2" data-series-finished="2" data-volume="8">
       <a class="book-cover-link" href="books/44.html" aria-label="查看《败犬女主太多了！ 第8卷（首刷）》详情">
       <div class="book-cover">
         <img src="uploads/123e3d2a436c4c5d8b30ef02d8c6976d.jpg" alt="《败犬女主太多了！ 第8卷（首刷）》封面" loading="lazy" width="300" height="400">
@@ -335,8 +612,9 @@
         <span class="reading-label">已读</span>
       </div>
       </a>
-      <div class="book-info"><a class="book-title-link" href="books/44.html"><h3>败犬女主太多了！ 第8卷（首刷）</h3></a>
+      <div class="book-info"><a class="book-title-link" href="books/44.html"><h3>败犬女主太多了！ 第8卷<span hidden>（首刷）</span></h3></a>
         <span class="volume-status" data-status="已读">已读</span>
+        <span class="collection-badge" data-variant="first-print">首刷</span>
         
         <div class="book-details">
           <span class="edition-label">台版</span>
@@ -351,7 +629,8 @@
     
     
     
-    <article class="book-card" data-series="败犬女主太多了！" data-series-total="2" data-series-finished="2" data-series-cost="合计 ¥170.00">
+    
+    <article class="book-card" data-series="败犬女主太多了！" data-series-rank="4" data-series-total="2" data-series-finished="2">
       <a class="book-cover-link" href="books/43.html" aria-label="查看《败犬女主太多了！ 第8.5卷（首刷）》详情">
       <div class="book-cover">
         <img src="uploads/661b99e633a34f2292445bd3dc7c2642.jpg" alt="《败犬女主太多了！ 第8.5卷（首刷）》封面" loading="lazy" width="300" height="400">
@@ -360,8 +639,9 @@
         <span class="reading-label">已读</span>
       </div>
       </a>
-      <div class="book-info"><a class="book-title-link" href="books/43.html"><h3>败犬女主太多了！ 第8.5卷（首刷）</h3></a>
+      <div class="book-info"><a class="book-title-link" href="books/43.html"><h3>败犬女主太多了！ 第8.5卷<span hidden>（首刷）</span></h3></a>
         <span class="volume-status" data-status="已读">已读</span>
+        <span class="collection-badge" data-variant="first-print">首刷</span>
         
         <div class="book-details">
           <span class="edition-label">台版</span>
@@ -376,7 +656,8 @@
     
     
     
-    <article class="book-card" data-series="玩玩的恋爱关系" data-series-total="1" data-series-finished="0" data-series-cost="合计 ¥75.00">
+    
+    <article class="book-card" data-series="玩玩的恋爱关系" data-series-rank="3" data-series-total="1" data-series-finished="0" data-volume="1">
       <a class="book-cover-link" href="books/62.html" aria-label="查看《玩玩的恋爱关系 第1卷（首刷）》详情">
       <div class="book-cover">
         <img src="uploads/6a26c734505949e3b8764198d5046603.jpg" alt="《玩玩的恋爱关系 第1卷（首刷）》封面" loading="lazy" width="300" height="400">
@@ -385,8 +666,9 @@
         <span class="reading-label">待读</span>
       </div>
       </a>
-      <div class="book-info"><a class="book-title-link" href="books/62.html"><h3>玩玩的恋爱关系 第1卷（首刷）</h3></a>
+      <div class="book-info"><a class="book-title-link" href="books/62.html"><h3>玩玩的恋爱关系 第1卷<span hidden>（首刷）</span></h3></a>
         <span class="volume-status" data-status="待读">待读</span>
+        <span class="collection-badge" data-variant="first-print">首刷</span>
         
         <div class="book-details">
           <span class="edition-label">台版</span>
@@ -401,7 +683,8 @@
     
     
     
-    <article class="book-card" data-series="这里是终末停滞委员会" data-series-total="1" data-series-finished="0" data-series-cost="合计 ¥65.70">
+    
+    <article class="book-card" data-series="这里是终末停滞委员会" data-series-rank="5" data-series-total="1" data-series-finished="0" data-volume="3">
       <a class="book-cover-link" href="books/61.html" aria-label="查看《这里是终末停滞委员会 第3卷（首限）》详情">
       <div class="book-cover">
         <img src="uploads/c9394e1c826d4ad6a1ade30da707f119.jpg" alt="《这里是终末停滞委员会 第3卷（首限）》封面" loading="lazy" width="300" height="400">
@@ -410,8 +693,9 @@
         <span class="reading-label">待读</span>
       </div>
       </a>
-      <div class="book-info"><a class="book-title-link" href="books/61.html"><h3>这里是终末停滞委员会 第3卷（首限）</h3></a>
+      <div class="book-info"><a class="book-title-link" href="books/61.html"><h3>这里是终末停滞委员会 第3卷<span hidden>（首限）</span></h3></a>
         <span class="volume-status" data-status="待读">待读</span>
+        <span class="collection-badge" data-variant="limited">首限</span>
         
         <div class="book-details">
           <span class="edition-label">台版</span>
@@ -426,7 +710,8 @@
     
     
     
-    <article class="book-card" data-series="与猫相邻尚不识恋" data-series-total="1" data-series-finished="0" data-series-cost="合计 ¥49.00">
+    
+    <article class="book-card" data-series="与猫相邻尚不识恋" data-series-rank="7" data-series-total="1" data-series-finished="0" data-volume="4">
       <a class="book-cover-link" href="books/60.html" aria-label="查看《与猫相邻尚不识恋 第4卷（首限）》详情">
       <div class="book-cover">
         <img src="uploads/b6cca87b5016476d9521813d6c4ec1df.jpg" alt="《与猫相邻尚不识恋 第4卷（首限）》封面" loading="lazy" width="300" height="400">
@@ -435,8 +720,9 @@
         <span class="reading-label">待读</span>
       </div>
       </a>
-      <div class="book-info"><a class="book-title-link" href="books/60.html"><h3>与猫相邻尚不识恋 第4卷（首限）</h3></a>
+      <div class="book-info"><a class="book-title-link" href="books/60.html"><h3>与猫相邻尚不识恋 第4卷<span hidden>（首限）</span></h3></a>
         <span class="volume-status" data-status="待读">待读</span>
+        <span class="collection-badge" data-variant="limited">首限</span>
         
         <div class="book-details">
           <span class="edition-label">台版</span>
@@ -451,7 +737,8 @@
     
     
     
-    <article class="book-card" data-series="邻家天使" data-series-total="6" data-series-finished="6" data-series-cost="合计 ¥267.30">
+    
+    <article class="book-card" data-series="邻家天使" data-series-rank="6" data-series-total="6" data-series-finished="6" data-volume="1">
       <a class="book-cover-link" href="books/30.html" aria-label="查看《邻家天使 第1卷（首限）》详情">
       <div class="book-cover">
         <img src="uploads/ad9d518ad1a64965b0076f26be3e8bdf.jpg" alt="《邻家天使 第1卷（首限）》封面" loading="lazy" width="300" height="400">
@@ -460,8 +747,9 @@
         <span class="reading-label">已读</span>
       </div>
       </a>
-      <div class="book-info"><a class="book-title-link" href="books/30.html"><h3>邻家天使 第1卷（首限）</h3></a>
+      <div class="book-info"><a class="book-title-link" href="books/30.html"><h3>邻家天使 第1卷<span hidden>（首限）</span></h3></a>
         <span class="volume-status" data-status="已读">已读</span>
+        <span class="collection-badge" data-variant="limited">首限</span>
         
         <div class="book-details">
           <span class="edition-label">台版</span>
@@ -476,7 +764,8 @@
     
     
     
-    <article class="book-card" data-series="邻家天使" data-series-total="6" data-series-finished="6" data-series-cost="合计 ¥267.30">
+    
+    <article class="book-card" data-series="邻家天使" data-series-rank="6" data-series-total="6" data-series-finished="6" data-volume="2">
       <a class="book-cover-link" href="books/31.html" aria-label="查看《邻家天使 第2卷（普版）》详情">
       <div class="book-cover">
         <img src="uploads/143f52ef3a8349fcb42e48004961615a.jpg" alt="《邻家天使 第2卷（普版）》封面" loading="lazy" width="300" height="400">
@@ -485,8 +774,9 @@
         <span class="reading-label">已读</span>
       </div>
       </a>
-      <div class="book-info"><a class="book-title-link" href="books/31.html"><h3>邻家天使 第2卷（普版）</h3></a>
+      <div class="book-info"><a class="book-title-link" href="books/31.html"><h3>邻家天使 第2卷<span hidden>（普版）</span></h3></a>
         <span class="volume-status" data-status="已读">已读</span>
+        <span class="collection-badge" data-variant="regular">普版</span>
         
         <div class="book-details">
           <span class="edition-label">台版</span>
@@ -501,7 +791,8 @@
     
     
     
-    <article class="book-card" data-series="邻家天使" data-series-total="6" data-series-finished="6" data-series-cost="合计 ¥267.30">
+    
+    <article class="book-card" data-series="邻家天使" data-series-rank="6" data-series-total="6" data-series-finished="6" data-volume="3">
       <a class="book-cover-link" href="books/32.html" aria-label="查看《邻家天使 第3卷（普版）》详情">
       <div class="book-cover">
         <img src="uploads/5e1fd16e79d74cd7975523e2efcbe720.jpg" alt="《邻家天使 第3卷（普版）》封面" loading="lazy" width="300" height="400">
@@ -510,8 +801,9 @@
         <span class="reading-label">已读</span>
       </div>
       </a>
-      <div class="book-info"><a class="book-title-link" href="books/32.html"><h3>邻家天使 第3卷（普版）</h3></a>
+      <div class="book-info"><a class="book-title-link" href="books/32.html"><h3>邻家天使 第3卷<span hidden>（普版）</span></h3></a>
         <span class="volume-status" data-status="已读">已读</span>
+        <span class="collection-badge" data-variant="regular">普版</span>
         
         <div class="book-details">
           <span class="edition-label">台版</span>
@@ -526,7 +818,8 @@
     
     
     
-    <article class="book-card" data-series="邻家天使" data-series-total="6" data-series-finished="6" data-series-cost="合计 ¥267.30">
+    
+    <article class="book-card" data-series="邻家天使" data-series-rank="6" data-series-total="6" data-series-finished="6" data-volume="4">
       <a class="book-cover-link" href="books/33.html" aria-label="查看《邻家天使 第4卷（首限）》详情">
       <div class="book-cover">
         <img src="uploads/5e5b2af72efd420783d10adadde161df.jpg" alt="《邻家天使 第4卷（首限）》封面" loading="lazy" width="300" height="400">
@@ -535,8 +828,9 @@
         <span class="reading-label">已读</span>
       </div>
       </a>
-      <div class="book-info"><a class="book-title-link" href="books/33.html"><h3>邻家天使 第4卷（首限）</h3></a>
+      <div class="book-info"><a class="book-title-link" href="books/33.html"><h3>邻家天使 第4卷<span hidden>（首限）</span></h3></a>
         <span class="volume-status" data-status="已读">已读</span>
+        <span class="collection-badge" data-variant="limited">首限</span>
         
         <div class="book-details">
           <span class="edition-label">台版</span>
@@ -551,7 +845,8 @@
     
     
     
-    <article class="book-card" data-series="邻家天使" data-series-total="6" data-series-finished="6" data-series-cost="合计 ¥267.30">
+    
+    <article class="book-card" data-series="邻家天使" data-series-rank="6" data-series-total="6" data-series-finished="6" data-volume="5">
       <a class="book-cover-link" href="books/34.html" aria-label="查看《邻家天使 第5卷（特装版）》详情">
       <div class="book-cover">
         <img src="uploads/aad64748f3b0480588ae2d82699b5b2c.jpg" alt="《邻家天使 第5卷（特装版）》封面" loading="lazy" width="300" height="400">
@@ -560,8 +855,9 @@
         <span class="reading-label">已读</span>
       </div>
       </a>
-      <div class="book-info"><a class="book-title-link" href="books/34.html"><h3>邻家天使 第5卷（特装版）</h3></a>
+      <div class="book-info"><a class="book-title-link" href="books/34.html"><h3>邻家天使 第5卷<span hidden>（特装版）</span></h3></a>
         <span class="volume-status" data-status="已读">已读</span>
+        <span class="collection-badge" data-variant="deluxe">特装</span>
         
         <div class="book-details">
           <span class="edition-label">台版</span>
@@ -576,7 +872,8 @@
     
     
     
-    <article class="book-card" data-series="邻家天使" data-series-total="6" data-series-finished="6" data-series-cost="合计 ¥267.30">
+    
+    <article class="book-card" data-series="邻家天使" data-series-rank="6" data-series-total="6" data-series-finished="6" data-volume="6">
       <a class="book-cover-link" href="books/35.html" aria-label="查看《邻家天使 第6卷（首限）》详情">
       <div class="book-cover">
         <img src="uploads/61f27a46a7814a5fb781f638b26fb923.jpg" alt="《邻家天使 第6卷（首限）》封面" loading="lazy" width="300" height="400">
@@ -585,8 +882,9 @@
         <span class="reading-label">已读</span>
       </div>
       </a>
-      <div class="book-info"><a class="book-title-link" href="books/35.html"><h3>邻家天使 第6卷（首限）</h3></a>
+      <div class="book-info"><a class="book-title-link" href="books/35.html"><h3>邻家天使 第6卷<span hidden>（首限）</span></h3></a>
         <span class="volume-status" data-status="已读">已读</span>
+        <span class="collection-badge" data-variant="limited">首限</span>
         
         <div class="book-details">
           <span class="edition-label">台版</span>
@@ -601,7 +899,8 @@
     
     
     
-    <article class="book-card" data-series="青春之箱" data-series-total="15" data-series-finished="14" data-series-cost="合计 ¥289.50">
+    
+    <article class="book-card" data-series="青春之箱" data-series-rank="1" data-series-total="15" data-series-finished="15" data-volume="1">
       <a class="book-cover-link" href="books/45.html" aria-label="查看《青春之箱 第1卷（普版）》详情">
       <div class="book-cover">
         <img src="uploads/50278c862a4b41deb00cea94b1d8321e.jpg" alt="《青春之箱 第1卷（普版）》封面" loading="lazy" width="300" height="400">
@@ -610,8 +909,9 @@
         <span class="reading-label">已读</span>
       </div>
       </a>
-      <div class="book-info"><a class="book-title-link" href="books/45.html"><h3>青春之箱 第1卷（普版）</h3></a>
+      <div class="book-info"><a class="book-title-link" href="books/45.html"><h3>青春之箱 第1卷<span hidden>（普版）</span></h3></a>
         <span class="volume-status" data-status="已读">已读</span>
+        <span class="collection-badge" data-variant="regular">普版</span>
         
         <div class="book-details">
           <span class="edition-label">台版</span>
@@ -626,7 +926,8 @@
     
     
     
-    <article class="book-card" data-series="青春之箱" data-series-total="15" data-series-finished="14" data-series-cost="合计 ¥289.50">
+    
+    <article class="book-card" data-series="青春之箱" data-series-rank="1" data-series-total="15" data-series-finished="15" data-volume="2">
       <a class="book-cover-link" href="books/46.html" aria-label="查看《青春之箱 第2卷（首刷）》详情">
       <div class="book-cover">
         <img src="uploads/5d476a51b14c45bf9b7f550db672c198.jpg" alt="《青春之箱 第2卷（首刷）》封面" loading="lazy" width="300" height="400">
@@ -635,8 +936,9 @@
         <span class="reading-label">已读</span>
       </div>
       </a>
-      <div class="book-info"><a class="book-title-link" href="books/46.html"><h3>青春之箱 第2卷（首刷）</h3></a>
+      <div class="book-info"><a class="book-title-link" href="books/46.html"><h3>青春之箱 第2卷<span hidden>（首刷）</span></h3></a>
         <span class="volume-status" data-status="已读">已读</span>
+        <span class="collection-badge" data-variant="first-print">首刷</span>
         
         <div class="book-details">
           <span class="edition-label">台版</span>
@@ -651,7 +953,8 @@
     
     
     
-    <article class="book-card" data-series="青春之箱" data-series-total="15" data-series-finished="14" data-series-cost="合计 ¥289.50">
+    
+    <article class="book-card" data-series="青春之箱" data-series-rank="1" data-series-total="15" data-series-finished="15" data-volume="3">
       <a class="book-cover-link" href="books/47.html" aria-label="查看《青春之箱 第3卷（首限）》详情">
       <div class="book-cover">
         <img src="uploads/b8489c9328c9410fa32b885a805157fa.jpg" alt="《青春之箱 第3卷（首限）》封面" loading="lazy" width="300" height="400">
@@ -660,8 +963,9 @@
         <span class="reading-label">已读</span>
       </div>
       </a>
-      <div class="book-info"><a class="book-title-link" href="books/47.html"><h3>青春之箱 第3卷（首限）</h3></a>
+      <div class="book-info"><a class="book-title-link" href="books/47.html"><h3>青春之箱 第3卷<span hidden>（首限）</span></h3></a>
         <span class="volume-status" data-status="已读">已读</span>
+        <span class="collection-badge" data-variant="limited">首限</span>
         
         <div class="book-details">
           <span class="edition-label">台版</span>
@@ -676,7 +980,8 @@
     
     
     
-    <article class="book-card" data-series="青春之箱" data-series-total="15" data-series-finished="14" data-series-cost="合计 ¥289.50">
+    
+    <article class="book-card" data-series="青春之箱" data-series-rank="1" data-series-total="15" data-series-finished="15" data-volume="4">
       <a class="book-cover-link" href="books/48.html" aria-label="查看《青春之箱 第4卷（首限）》详情">
       <div class="book-cover">
         <img src="uploads/cd53a9708aec4b80987693ff009808c2.jpg" alt="《青春之箱 第4卷（首限）》封面" loading="lazy" width="300" height="400">
@@ -685,8 +990,9 @@
         <span class="reading-label">已读</span>
       </div>
       </a>
-      <div class="book-info"><a class="book-title-link" href="books/48.html"><h3>青春之箱 第4卷（首限）</h3></a>
+      <div class="book-info"><a class="book-title-link" href="books/48.html"><h3>青春之箱 第4卷<span hidden>（首限）</span></h3></a>
         <span class="volume-status" data-status="已读">已读</span>
+        <span class="collection-badge" data-variant="limited">首限</span>
         
         <div class="book-details">
           <span class="edition-label">台版</span>
@@ -701,7 +1007,8 @@
     
     
     
-    <article class="book-card" data-series="青春之箱" data-series-total="15" data-series-finished="14" data-series-cost="合计 ¥289.50">
+    
+    <article class="book-card" data-series="青春之箱" data-series-rank="1" data-series-total="15" data-series-finished="15" data-volume="5">
       <a class="book-cover-link" href="books/49.html" aria-label="查看《青春之箱 第5卷（首限）》详情">
       <div class="book-cover">
         <img src="uploads/4bcd56bf11f5401caffa8332245283b5.jpg" alt="《青春之箱 第5卷（首限）》封面" loading="lazy" width="300" height="400">
@@ -710,8 +1017,9 @@
         <span class="reading-label">已读</span>
       </div>
       </a>
-      <div class="book-info"><a class="book-title-link" href="books/49.html"><h3>青春之箱 第5卷（首限）</h3></a>
+      <div class="book-info"><a class="book-title-link" href="books/49.html"><h3>青春之箱 第5卷<span hidden>（首限）</span></h3></a>
         <span class="volume-status" data-status="已读">已读</span>
+        <span class="collection-badge" data-variant="limited">首限</span>
         
         <div class="book-details">
           <span class="edition-label">台版</span>
@@ -726,7 +1034,8 @@
     
     
     
-    <article class="book-card" data-series="青春之箱" data-series-total="15" data-series-finished="14" data-series-cost="合计 ¥289.50">
+    
+    <article class="book-card" data-series="青春之箱" data-series-rank="1" data-series-total="15" data-series-finished="15" data-volume="6">
       <a class="book-cover-link" href="books/50.html" aria-label="查看《青春之箱 第6卷（首限）》详情">
       <div class="book-cover">
         <img src="uploads/158d2dbfe5f44cf48d2478152e5e19ef.jpg" alt="《青春之箱 第6卷（首限）》封面" loading="lazy" width="300" height="400">
@@ -735,8 +1044,9 @@
         <span class="reading-label">已读</span>
       </div>
       </a>
-      <div class="book-info"><a class="book-title-link" href="books/50.html"><h3>青春之箱 第6卷（首限）</h3></a>
+      <div class="book-info"><a class="book-title-link" href="books/50.html"><h3>青春之箱 第6卷<span hidden>（首限）</span></h3></a>
         <span class="volume-status" data-status="已读">已读</span>
+        <span class="collection-badge" data-variant="limited">首限</span>
         
         <div class="book-details">
           <span class="edition-label">台版</span>
@@ -751,7 +1061,8 @@
     
     
     
-    <article class="book-card" data-series="青春之箱" data-series-total="15" data-series-finished="14" data-series-cost="合计 ¥289.50">
+    
+    <article class="book-card" data-series="青春之箱" data-series-rank="1" data-series-total="15" data-series-finished="15" data-volume="7">
       <a class="book-cover-link" href="books/51.html" aria-label="查看《青春之箱 第7卷（首限）》详情">
       <div class="book-cover">
         <img src="uploads/d9745e369cb24498b11187e2ea648a26.jpg" alt="《青春之箱 第7卷（首限）》封面" loading="lazy" width="300" height="400">
@@ -760,8 +1071,9 @@
         <span class="reading-label">已读</span>
       </div>
       </a>
-      <div class="book-info"><a class="book-title-link" href="books/51.html"><h3>青春之箱 第7卷（首限）</h3></a>
+      <div class="book-info"><a class="book-title-link" href="books/51.html"><h3>青春之箱 第7卷<span hidden>（首限）</span></h3></a>
         <span class="volume-status" data-status="已读">已读</span>
+        <span class="collection-badge" data-variant="limited">首限</span>
         
         <div class="book-details">
           <span class="edition-label">台版</span>
@@ -776,7 +1088,8 @@
     
     
     
-    <article class="book-card" data-series="青春之箱" data-series-total="15" data-series-finished="14" data-series-cost="合计 ¥289.50">
+    
+    <article class="book-card" data-series="青春之箱" data-series-rank="1" data-series-total="15" data-series-finished="15" data-volume="8">
       <a class="book-cover-link" href="books/52.html" aria-label="查看《青春之箱 第8卷（首限）》详情">
       <div class="book-cover">
         <img src="uploads/4f83f65c3a9747d2908856bf6c497148.jpg" alt="《青春之箱 第8卷（首限）》封面" loading="lazy" width="300" height="400">
@@ -785,8 +1098,9 @@
         <span class="reading-label">已读</span>
       </div>
       </a>
-      <div class="book-info"><a class="book-title-link" href="books/52.html"><h3>青春之箱 第8卷（首限）</h3></a>
+      <div class="book-info"><a class="book-title-link" href="books/52.html"><h3>青春之箱 第8卷<span hidden>（首限）</span></h3></a>
         <span class="volume-status" data-status="已读">已读</span>
+        <span class="collection-badge" data-variant="limited">首限</span>
         
         <div class="book-details">
           <span class="edition-label">台版</span>
@@ -801,7 +1115,8 @@
     
     
     
-    <article class="book-card" data-series="青春之箱" data-series-total="15" data-series-finished="14" data-series-cost="合计 ¥289.50">
+    
+    <article class="book-card" data-series="青春之箱" data-series-rank="1" data-series-total="15" data-series-finished="15" data-volume="9">
       <a class="book-cover-link" href="books/53.html" aria-label="查看《青春之箱 第9卷（首限）》详情">
       <div class="book-cover">
         <img src="uploads/9451bcc248f047d3ba3539ba2c89f6e3.jpg" alt="《青春之箱 第9卷（首限）》封面" loading="lazy" width="300" height="400">
@@ -810,8 +1125,9 @@
         <span class="reading-label">已读</span>
       </div>
       </a>
-      <div class="book-info"><a class="book-title-link" href="books/53.html"><h3>青春之箱 第9卷（首限）</h3></a>
+      <div class="book-info"><a class="book-title-link" href="books/53.html"><h3>青春之箱 第9卷<span hidden>（首限）</span></h3></a>
         <span class="volume-status" data-status="已读">已读</span>
+        <span class="collection-badge" data-variant="limited">首限</span>
         
         <div class="book-details">
           <span class="edition-label">台版</span>
@@ -826,7 +1142,8 @@
     
     
     
-    <article class="book-card" data-series="青春之箱" data-series-total="15" data-series-finished="14" data-series-cost="合计 ¥289.50">
+    
+    <article class="book-card" data-series="青春之箱" data-series-rank="1" data-series-total="15" data-series-finished="15" data-volume="10">
       <a class="book-cover-link" href="books/54.html" aria-label="查看《青春之箱 第10卷（首限）》详情">
       <div class="book-cover">
         <img src="uploads/2d7353cb7efd4a239a7786eeb3db6742.jpg" alt="《青春之箱 第10卷（首限）》封面" loading="lazy" width="300" height="400">
@@ -835,8 +1152,9 @@
         <span class="reading-label">已读</span>
       </div>
       </a>
-      <div class="book-info"><a class="book-title-link" href="books/54.html"><h3>青春之箱 第10卷（首限）</h3></a>
+      <div class="book-info"><a class="book-title-link" href="books/54.html"><h3>青春之箱 第10卷<span hidden>（首限）</span></h3></a>
         <span class="volume-status" data-status="已读">已读</span>
+        <span class="collection-badge" data-variant="limited">首限</span>
         
         <div class="book-details">
           <span class="edition-label">台版</span>
@@ -851,7 +1169,8 @@
     
     
     
-    <article class="book-card" data-series="青春之箱" data-series-total="15" data-series-finished="14" data-series-cost="合计 ¥289.50">
+    
+    <article class="book-card" data-series="青春之箱" data-series-rank="1" data-series-total="15" data-series-finished="15" data-volume="11">
       <a class="book-cover-link" href="books/55.html" aria-label="查看《青春之箱 第11卷（首限）》详情">
       <div class="book-cover">
         <img src="uploads/6cf432b5e8a24a23b062e8adaae463bc.jpg" alt="《青春之箱 第11卷（首限）》封面" loading="lazy" width="300" height="400">
@@ -860,8 +1179,9 @@
         <span class="reading-label">已读</span>
       </div>
       </a>
-      <div class="book-info"><a class="book-title-link" href="books/55.html"><h3>青春之箱 第11卷（首限）</h3></a>
+      <div class="book-info"><a class="book-title-link" href="books/55.html"><h3>青春之箱 第11卷<span hidden>（首限）</span></h3></a>
         <span class="volume-status" data-status="已读">已读</span>
+        <span class="collection-badge" data-variant="limited">首限</span>
         
         <div class="book-details">
           <span class="edition-label">台版</span>
@@ -876,7 +1196,8 @@
     
     
     
-    <article class="book-card" data-series="青春之箱" data-series-total="15" data-series-finished="14" data-series-cost="合计 ¥289.50">
+    
+    <article class="book-card" data-series="青春之箱" data-series-rank="1" data-series-total="15" data-series-finished="15" data-volume="12">
       <a class="book-cover-link" href="books/56.html" aria-label="查看《青春之箱 第12卷（首限）》详情">
       <div class="book-cover">
         <img src="uploads/f63d4c8afeca42ba83bcf41e74bbe43a.jpg" alt="《青春之箱 第12卷（首限）》封面" loading="lazy" width="300" height="400">
@@ -885,8 +1206,9 @@
         <span class="reading-label">已读</span>
       </div>
       </a>
-      <div class="book-info"><a class="book-title-link" href="books/56.html"><h3>青春之箱 第12卷（首限）</h3></a>
+      <div class="book-info"><a class="book-title-link" href="books/56.html"><h3>青春之箱 第12卷<span hidden>（首限）</span></h3></a>
         <span class="volume-status" data-status="已读">已读</span>
+        <span class="collection-badge" data-variant="limited">首限</span>
         
         <div class="book-details">
           <span class="edition-label">台版</span>
@@ -901,7 +1223,8 @@
     
     
     
-    <article class="book-card" data-series="青春之箱" data-series-total="15" data-series-finished="14" data-series-cost="合计 ¥289.50">
+    
+    <article class="book-card" data-series="青春之箱" data-series-rank="1" data-series-total="15" data-series-finished="15" data-volume="13">
       <a class="book-cover-link" href="books/57.html" aria-label="查看《青春之箱 第13卷（首限）》详情">
       <div class="book-cover">
         <img src="uploads/696a62a73b334f8f80b544b4ca0e03d6.jpg" alt="《青春之箱 第13卷（首限）》封面" loading="lazy" width="300" height="400">
@@ -910,8 +1233,9 @@
         <span class="reading-label">已读</span>
       </div>
       </a>
-      <div class="book-info"><a class="book-title-link" href="books/57.html"><h3>青春之箱 第13卷（首限）</h3></a>
+      <div class="book-info"><a class="book-title-link" href="books/57.html"><h3>青春之箱 第13卷<span hidden>（首限）</span></h3></a>
         <span class="volume-status" data-status="已读">已读</span>
+        <span class="collection-badge" data-variant="limited">首限</span>
         
         <div class="book-details">
           <span class="edition-label">台版</span>
@@ -926,17 +1250,19 @@
     
     
     
-    <article class="book-card" data-series="青春之箱" data-series-total="15" data-series-finished="14" data-series-cost="合计 ¥289.50">
+    
+    <article class="book-card" data-series="青春之箱" data-series-rank="1" data-series-total="15" data-series-finished="15" data-volume="14">
       <a class="book-cover-link" href="books/58.html" aria-label="查看《青春之箱 第14卷（首限）》详情">
       <div class="book-cover">
         <img src="uploads/1f3a66fbd8604c729b52963359d73fc6.jpg" alt="《青春之箱 第14卷（首限）》封面" loading="lazy" width="300" height="400">
         
         <span class="category-label">漫画</span>
-        <span class="reading-label">在读</span>
+        <span class="reading-label">已读</span>
       </div>
       </a>
-      <div class="book-info"><a class="book-title-link" href="books/58.html"><h3>青春之箱 第14卷（首限）</h3></a>
-        <span class="volume-status" data-status="在读">在读</span>
+      <div class="book-info"><a class="book-title-link" href="books/58.html"><h3>青春之箱 第14卷<span hidden>（首限）</span></h3></a>
+        <span class="volume-status" data-status="已读">已读</span>
+        <span class="collection-badge" data-variant="limited">首限</span>
         
         <div class="book-details">
           <span class="edition-label">台版</span>
@@ -951,7 +1277,8 @@
     
     
     
-    <article class="book-card" data-series="青春之箱" data-series-total="15" data-series-finished="14" data-series-cost="合计 ¥289.50">
+    
+    <article class="book-card" data-series="青春之箱" data-series-rank="1" data-series-total="15" data-series-finished="15" data-volume="15">
       <a class="book-cover-link" href="books/59.html" aria-label="查看《青春之箱 第15卷（首限）》详情">
       <div class="book-cover">
         <img src="uploads/a2ec1125e060450fa4f0d20a6b7ecf82.jpg" alt="《青春之箱 第15卷（首限）》封面" loading="lazy" width="300" height="400">
@@ -960,8 +1287,9 @@
         <span class="reading-label">已读</span>
       </div>
       </a>
-      <div class="book-info"><a class="book-title-link" href="books/59.html"><h3>青春之箱 第15卷（首限）</h3></a>
+      <div class="book-info"><a class="book-title-link" href="books/59.html"><h3>青春之箱 第15卷<span hidden>（首限）</span></h3></a>
         <span class="volume-status" data-status="已读">已读</span>
+        <span class="collection-badge" data-variant="limited">首限</span>
         
         <div class="book-details">
           <span class="edition-label">台版</span>
@@ -976,7 +1304,8 @@
     
     
     
-    <article class="book-card" data-series="花熏凛然" data-series-total="2" data-series-finished="2" data-series-cost="合计 ¥80.90">
+    
+    <article class="book-card" data-series="花熏凛然" data-series-rank="8" data-series-total="2" data-series-finished="2" data-volume="17">
       <a class="book-cover-link" href="books/37.html" aria-label="查看《熏香花朵凛然绽放 第17卷（首限）》详情">
       <div class="book-cover">
         <img src="uploads/5467af4989564b429c824bad4b0c0a07.jpg" alt="《熏香花朵凛然绽放 第17卷（首限）》封面" loading="lazy" width="300" height="400">
@@ -985,8 +1314,9 @@
         <span class="reading-label">已读</span>
       </div>
       </a>
-      <div class="book-info"><a class="book-title-link" href="books/37.html"><h3>熏香花朵凛然绽放 第17卷（首限）</h3></a>
+      <div class="book-info"><a class="book-title-link" href="books/37.html"><h3>熏香花朵凛然绽放 第17卷<span hidden>（首限）</span></h3></a>
         <span class="volume-status" data-status="已读">已读</span>
+        <span class="collection-badge" data-variant="limited">首限</span>
         
         <div class="book-details">
           <span class="edition-label">台版</span>
@@ -1001,7 +1331,8 @@
     
     
     
-    <article class="book-card" data-series="花熏凛然" data-series-total="2" data-series-finished="2" data-series-cost="合计 ¥80.90">
+    
+    <article class="book-card" data-series="花熏凛然" data-series-rank="8" data-series-total="2" data-series-finished="2" data-volume="8">
       <a class="book-cover-link" href="books/36.html" aria-label="查看《熏香花朵凛然绽放 第8卷（首限）》详情">
       <div class="book-cover">
         <img src="uploads/243ad0563c824395bd09667a6599bf69.jpg" alt="《熏香花朵凛然绽放 第8卷（首限）》封面" loading="lazy" width="300" height="400">
@@ -1010,8 +1341,9 @@
         <span class="reading-label">已读</span>
       </div>
       </a>
-      <div class="book-info"><a class="book-title-link" href="books/36.html"><h3>熏香花朵凛然绽放 第8卷（首限）</h3></a>
+      <div class="book-info"><a class="book-title-link" href="books/36.html"><h3>熏香花朵凛然绽放 第8卷<span hidden>（首限）</span></h3></a>
         <span class="volume-status" data-status="已读">已读</span>
+        <span class="collection-badge" data-variant="limited">首限</span>
         
         <div class="book-details">
           <span class="edition-label">台版</span>
@@ -1026,7 +1358,8 @@
     
     
     
-    <article class="book-card" data-series="正相反的你与我" data-series-total="6" data-series-finished="6" data-series-cost="合计 ¥120.00">
+    
+    <article class="book-card" data-series="正相反的你与我" data-series-rank="9" data-series-total="6" data-series-finished="6" data-volume="1">
       <a class="book-cover-link" href="books/24.html" aria-label="查看《正相反的你与我 第1卷（首限）》详情">
       <div class="book-cover">
         <img src="uploads/614a4c0f8b084ae683edefde455d5534.jpg" alt="《正相反的你与我 第1卷（首限）》封面" loading="lazy" width="300" height="400">
@@ -1035,8 +1368,9 @@
         <span class="reading-label">已读</span>
       </div>
       </a>
-      <div class="book-info"><a class="book-title-link" href="books/24.html"><h3>正相反的你与我 第1卷（首限）</h3></a>
+      <div class="book-info"><a class="book-title-link" href="books/24.html"><h3>正相反的你与我 第1卷<span hidden>（首限）</span></h3></a>
         <span class="volume-status" data-status="已读">已读</span>
+        <span class="collection-badge" data-variant="limited">首限</span>
         
         <div class="book-details">
           <span class="edition-label">简中</span>
@@ -1051,7 +1385,8 @@
     
     
     
-    <article class="book-card" data-series="正相反的你与我" data-series-total="6" data-series-finished="6" data-series-cost="合计 ¥120.00">
+    
+    <article class="book-card" data-series="正相反的你与我" data-series-rank="9" data-series-total="6" data-series-finished="6" data-volume="2">
       <a class="book-cover-link" href="books/25.html" aria-label="查看《正相反的你与我 第2卷（首限）》详情">
       <div class="book-cover">
         <img src="uploads/cf0a7acf751a46209f07f8b53f70d5bb.jpg" alt="《正相反的你与我 第2卷（首限）》封面" loading="lazy" width="300" height="400">
@@ -1060,8 +1395,9 @@
         <span class="reading-label">已读</span>
       </div>
       </a>
-      <div class="book-info"><a class="book-title-link" href="books/25.html"><h3>正相反的你与我 第2卷（首限）</h3></a>
+      <div class="book-info"><a class="book-title-link" href="books/25.html"><h3>正相反的你与我 第2卷<span hidden>（首限）</span></h3></a>
         <span class="volume-status" data-status="已读">已读</span>
+        <span class="collection-badge" data-variant="limited">首限</span>
         
         <div class="book-details">
           <span class="edition-label">简中</span>
@@ -1076,7 +1412,8 @@
     
     
     
-    <article class="book-card" data-series="正相反的你与我" data-series-total="6" data-series-finished="6" data-series-cost="合计 ¥120.00">
+    
+    <article class="book-card" data-series="正相反的你与我" data-series-rank="9" data-series-total="6" data-series-finished="6" data-volume="3">
       <a class="book-cover-link" href="books/26.html" aria-label="查看《正相反的你与我 第3卷（首限）》详情">
       <div class="book-cover">
         <img src="uploads/5d5fb727a4834b6cae333fccd65c8bfc.jpg" alt="《正相反的你与我 第3卷（首限）》封面" loading="lazy" width="300" height="400">
@@ -1085,8 +1422,9 @@
         <span class="reading-label">已读</span>
       </div>
       </a>
-      <div class="book-info"><a class="book-title-link" href="books/26.html"><h3>正相反的你与我 第3卷（首限）</h3></a>
+      <div class="book-info"><a class="book-title-link" href="books/26.html"><h3>正相反的你与我 第3卷<span hidden>（首限）</span></h3></a>
         <span class="volume-status" data-status="已读">已读</span>
+        <span class="collection-badge" data-variant="limited">首限</span>
         
         <div class="book-details">
           <span class="edition-label">简中</span>
@@ -1101,7 +1439,8 @@
     
     
     
-    <article class="book-card" data-series="正相反的你与我" data-series-total="6" data-series-finished="6" data-series-cost="合计 ¥120.00">
+    
+    <article class="book-card" data-series="正相反的你与我" data-series-rank="9" data-series-total="6" data-series-finished="6" data-volume="4">
       <a class="book-cover-link" href="books/27.html" aria-label="查看《正相反的你与我 第4卷（首限）》详情">
       <div class="book-cover">
         <img src="uploads/f65f3b9d4cde46c78d54cc81c91af358.jpg" alt="《正相反的你与我 第4卷（首限）》封面" loading="lazy" width="300" height="400">
@@ -1110,8 +1449,9 @@
         <span class="reading-label">已读</span>
       </div>
       </a>
-      <div class="book-info"><a class="book-title-link" href="books/27.html"><h3>正相反的你与我 第4卷（首限）</h3></a>
+      <div class="book-info"><a class="book-title-link" href="books/27.html"><h3>正相反的你与我 第4卷<span hidden>（首限）</span></h3></a>
         <span class="volume-status" data-status="已读">已读</span>
+        <span class="collection-badge" data-variant="limited">首限</span>
         
         <div class="book-details">
           <span class="edition-label">简中</span>
@@ -1126,7 +1466,8 @@
     
     
     
-    <article class="book-card" data-series="正相反的你与我" data-series-total="6" data-series-finished="6" data-series-cost="合计 ¥120.00">
+    
+    <article class="book-card" data-series="正相反的你与我" data-series-rank="9" data-series-total="6" data-series-finished="6" data-volume="5">
       <a class="book-cover-link" href="books/28.html" aria-label="查看《正相反的你与我 第5卷（首限）》详情">
       <div class="book-cover">
         <img src="uploads/af317984a64340faa3902c1352cfaf36.jpg" alt="《正相反的你与我 第5卷（首限）》封面" loading="lazy" width="300" height="400">
@@ -1135,8 +1476,9 @@
         <span class="reading-label">已读</span>
       </div>
       </a>
-      <div class="book-info"><a class="book-title-link" href="books/28.html"><h3>正相反的你与我 第5卷（首限）</h3></a>
+      <div class="book-info"><a class="book-title-link" href="books/28.html"><h3>正相反的你与我 第5卷<span hidden>（首限）</span></h3></a>
         <span class="volume-status" data-status="已读">已读</span>
+        <span class="collection-badge" data-variant="limited">首限</span>
         
         <div class="book-details">
           <span class="edition-label">简中</span>
@@ -1151,7 +1493,8 @@
     
     
     
-    <article class="book-card" data-series="正相反的你与我" data-series-total="6" data-series-finished="6" data-series-cost="合计 ¥120.00">
+    
+    <article class="book-card" data-series="正相反的你与我" data-series-rank="9" data-series-total="6" data-series-finished="6" data-volume="6">
       <a class="book-cover-link" href="books/29.html" aria-label="查看《正相反的你与我 第6卷（首限）》详情">
       <div class="book-cover">
         <img src="uploads/81b6cad86b404ce0bf3f21d3759f21bd.jpg" alt="《正相反的你与我 第6卷（首限）》封面" loading="lazy" width="300" height="400">
@@ -1160,8 +1503,9 @@
         <span class="reading-label">已读</span>
       </div>
       </a>
-      <div class="book-info"><a class="book-title-link" href="books/29.html"><h3>正相反的你与我 第6卷（首限）</h3></a>
+      <div class="book-info"><a class="book-title-link" href="books/29.html"><h3>正相反的你与我 第6卷<span hidden>（首限）</span></h3></a>
         <span class="volume-status" data-status="已读">已读</span>
+        <span class="collection-badge" data-variant="limited">首限</span>
         
         <div class="book-details">
           <span class="edition-label">简中</span>
@@ -1176,7 +1520,8 @@
     
     
     
-    <article class="book-card" data-series="金牌得主" data-series-total="9" data-series-finished="9" data-series-cost="合计 ¥225.00">
+    
+    <article class="book-card" data-series="金牌得主" data-series-rank="10" data-series-total="9" data-series-finished="9" data-volume="1">
       <a class="book-cover-link" href="books/16.html" aria-label="查看《金牌得主 第1卷（首限）》详情">
       <div class="book-cover">
         <img src="uploads/ddd9a310a6e4453f8b3968fc90d811b9.jpg" alt="《金牌得主 第1卷（首限）》封面" loading="lazy" width="300" height="400">
@@ -1185,8 +1530,9 @@
         <span class="reading-label">已读</span>
       </div>
       </a>
-      <div class="book-info"><a class="book-title-link" href="books/16.html"><h3>金牌得主 第1卷（首限）</h3></a>
+      <div class="book-info"><a class="book-title-link" href="books/16.html"><h3>金牌得主 第1卷<span hidden>（首限）</span></h3></a>
         <span class="volume-status" data-status="已读">已读</span>
+        <span class="collection-badge" data-variant="limited">首限</span>
         
         <div class="book-details">
           <span class="edition-label">简中</span>
@@ -1201,7 +1547,8 @@
     
     
     
-    <article class="book-card" data-series="金牌得主" data-series-total="9" data-series-finished="9" data-series-cost="合计 ¥225.00">
+    
+    <article class="book-card" data-series="金牌得主" data-series-rank="10" data-series-total="9" data-series-finished="9" data-volume="2">
       <a class="book-cover-link" href="books/17.html" aria-label="查看《金牌得主 第2卷（首限）》详情">
       <div class="book-cover">
         <img src="uploads/7f307a667d654e72834ab3a971a1c1ba.jpg" alt="《金牌得主 第2卷（首限）》封面" loading="lazy" width="300" height="400">
@@ -1210,8 +1557,9 @@
         <span class="reading-label">已读</span>
       </div>
       </a>
-      <div class="book-info"><a class="book-title-link" href="books/17.html"><h3>金牌得主 第2卷（首限）</h3></a>
+      <div class="book-info"><a class="book-title-link" href="books/17.html"><h3>金牌得主 第2卷<span hidden>（首限）</span></h3></a>
         <span class="volume-status" data-status="已读">已读</span>
+        <span class="collection-badge" data-variant="limited">首限</span>
         
         <div class="book-details">
           <span class="edition-label">简中</span>
@@ -1226,7 +1574,8 @@
     
     
     
-    <article class="book-card" data-series="金牌得主" data-series-total="9" data-series-finished="9" data-series-cost="合计 ¥225.00">
+    
+    <article class="book-card" data-series="金牌得主" data-series-rank="10" data-series-total="9" data-series-finished="9" data-volume="3">
       <a class="book-cover-link" href="books/18.html" aria-label="查看《金牌得主 第3卷（首限）》详情">
       <div class="book-cover">
         <img src="uploads/fb76084fd3424eb2b7f386338b929d88.jpg" alt="《金牌得主 第3卷（首限）》封面" loading="lazy" width="300" height="400">
@@ -1235,8 +1584,9 @@
         <span class="reading-label">已读</span>
       </div>
       </a>
-      <div class="book-info"><a class="book-title-link" href="books/18.html"><h3>金牌得主 第3卷（首限）</h3></a>
+      <div class="book-info"><a class="book-title-link" href="books/18.html"><h3>金牌得主 第3卷<span hidden>（首限）</span></h3></a>
         <span class="volume-status" data-status="已读">已读</span>
+        <span class="collection-badge" data-variant="limited">首限</span>
         
         <div class="book-details">
           <span class="edition-label">简中</span>
@@ -1251,7 +1601,8 @@
     
     
     
-    <article class="book-card" data-series="金牌得主" data-series-total="9" data-series-finished="9" data-series-cost="合计 ¥225.00">
+    
+    <article class="book-card" data-series="金牌得主" data-series-rank="10" data-series-total="9" data-series-finished="9" data-volume="4">
       <a class="book-cover-link" href="books/19.html" aria-label="查看《金牌得主 第4卷（首限）》详情">
       <div class="book-cover">
         <img src="uploads/07771475c7c54990b211090a226f1dd7.jpg" alt="《金牌得主 第4卷（首限）》封面" loading="lazy" width="300" height="400">
@@ -1260,8 +1611,9 @@
         <span class="reading-label">已读</span>
       </div>
       </a>
-      <div class="book-info"><a class="book-title-link" href="books/19.html"><h3>金牌得主 第4卷（首限）</h3></a>
+      <div class="book-info"><a class="book-title-link" href="books/19.html"><h3>金牌得主 第4卷<span hidden>（首限）</span></h3></a>
         <span class="volume-status" data-status="已读">已读</span>
+        <span class="collection-badge" data-variant="limited">首限</span>
         
         <div class="book-details">
           <span class="edition-label">简中</span>
@@ -1276,7 +1628,8 @@
     
     
     
-    <article class="book-card" data-series="金牌得主" data-series-total="9" data-series-finished="9" data-series-cost="合计 ¥225.00">
+    
+    <article class="book-card" data-series="金牌得主" data-series-rank="10" data-series-total="9" data-series-finished="9" data-volume="5">
       <a class="book-cover-link" href="books/20.html" aria-label="查看《金牌得主 第5卷（首限）》详情">
       <div class="book-cover">
         <img src="uploads/7c36e34622d7452a8f327c48fb8b94b0.jpg" alt="《金牌得主 第5卷（首限）》封面" loading="lazy" width="300" height="400">
@@ -1285,8 +1638,9 @@
         <span class="reading-label">已读</span>
       </div>
       </a>
-      <div class="book-info"><a class="book-title-link" href="books/20.html"><h3>金牌得主 第5卷（首限）</h3></a>
+      <div class="book-info"><a class="book-title-link" href="books/20.html"><h3>金牌得主 第5卷<span hidden>（首限）</span></h3></a>
         <span class="volume-status" data-status="已读">已读</span>
+        <span class="collection-badge" data-variant="limited">首限</span>
         
         <div class="book-details">
           <span class="edition-label">简中</span>
@@ -1301,7 +1655,8 @@
     
     
     
-    <article class="book-card" data-series="金牌得主" data-series-total="9" data-series-finished="9" data-series-cost="合计 ¥225.00">
+    
+    <article class="book-card" data-series="金牌得主" data-series-rank="10" data-series-total="9" data-series-finished="9" data-volume="6">
       <a class="book-cover-link" href="books/21.html" aria-label="查看《金牌得主 第6卷（首限）》详情">
       <div class="book-cover">
         <img src="uploads/11b3dc701b4f4eaeaecdad1fafbeb887.jpg" alt="《金牌得主 第6卷（首限）》封面" loading="lazy" width="300" height="400">
@@ -1310,8 +1665,9 @@
         <span class="reading-label">已读</span>
       </div>
       </a>
-      <div class="book-info"><a class="book-title-link" href="books/21.html"><h3>金牌得主 第6卷（首限）</h3></a>
+      <div class="book-info"><a class="book-title-link" href="books/21.html"><h3>金牌得主 第6卷<span hidden>（首限）</span></h3></a>
         <span class="volume-status" data-status="已读">已读</span>
+        <span class="collection-badge" data-variant="limited">首限</span>
         
         <div class="book-details">
           <span class="edition-label">简中</span>
@@ -1326,7 +1682,8 @@
     
     
     
-    <article class="book-card" data-series="金牌得主" data-series-total="9" data-series-finished="9" data-series-cost="合计 ¥225.00">
+    
+    <article class="book-card" data-series="金牌得主" data-series-rank="10" data-series-total="9" data-series-finished="9" data-volume="7">
       <a class="book-cover-link" href="books/22.html" aria-label="查看《金牌得主 第7卷（首限）》详情">
       <div class="book-cover">
         <img src="uploads/989c7713c1c24d7480f342fa2205a0bc.jpg" alt="《金牌得主 第7卷（首限）》封面" loading="lazy" width="300" height="400">
@@ -1335,8 +1692,9 @@
         <span class="reading-label">已读</span>
       </div>
       </a>
-      <div class="book-info"><a class="book-title-link" href="books/22.html"><h3>金牌得主 第7卷（首限）</h3></a>
+      <div class="book-info"><a class="book-title-link" href="books/22.html"><h3>金牌得主 第7卷<span hidden>（首限）</span></h3></a>
         <span class="volume-status" data-status="已读">已读</span>
+        <span class="collection-badge" data-variant="limited">首限</span>
         
         <div class="book-details">
           <span class="edition-label">简中</span>
@@ -1351,7 +1709,8 @@
     
     
     
-    <article class="book-card" data-series="金牌得主" data-series-total="9" data-series-finished="9" data-series-cost="合计 ¥225.00">
+    
+    <article class="book-card" data-series="金牌得主" data-series-rank="10" data-series-total="9" data-series-finished="9" data-volume="8">
       <a class="book-cover-link" href="books/23.html" aria-label="查看《金牌得主 第8卷（首限）》详情">
       <div class="book-cover">
         <img src="uploads/289e70ed08cf455cbc33460d72290538.jpg" alt="《金牌得主 第8卷（首限）》封面" loading="lazy" width="300" height="400">
@@ -1360,8 +1719,9 @@
         <span class="reading-label">已读</span>
       </div>
       </a>
-      <div class="book-info"><a class="book-title-link" href="books/23.html"><h3>金牌得主 第8卷（首限）</h3></a>
+      <div class="book-info"><a class="book-title-link" href="books/23.html"><h3>金牌得主 第8卷<span hidden>（首限）</span></h3></a>
         <span class="volume-status" data-status="已读">已读</span>
+        <span class="collection-badge" data-variant="limited">首限</span>
         
         <div class="book-details">
           <span class="edition-label">简中</span>
@@ -1376,7 +1736,8 @@
     
     
     
-    <article class="book-card" data-series="金牌得主" data-series-total="9" data-series-finished="9" data-series-cost="合计 ¥225.00">
+    
+    <article class="book-card" data-series="金牌得主" data-series-rank="10" data-series-total="9" data-series-finished="9" data-volume="9">
       <a class="book-cover-link" href="books/15.html" aria-label="查看《金牌得主 第9卷（首限）》详情">
       <div class="book-cover">
         <img src="uploads/340159e547b642b39102b5ea878468dd.jpg" alt="《金牌得主 第9卷（首限）》封面" loading="lazy" width="300" height="400">
@@ -1385,8 +1746,9 @@
         <span class="reading-label">已读</span>
       </div>
       </a>
-      <div class="book-info"><a class="book-title-link" href="books/15.html"><h3>金牌得主 第9卷（首限）</h3></a>
+      <div class="book-info"><a class="book-title-link" href="books/15.html"><h3>金牌得主 第9卷<span hidden>（首限）</span></h3></a>
         <span class="volume-status" data-status="已读">已读</span>
+        <span class="collection-badge" data-variant="limited">首限</span>
         
         <div class="book-details">
           <span class="edition-label">简中</span>
@@ -1401,7 +1763,8 @@
     
     
     
-    <article class="book-card" data-series="婚姻剧毒" data-series-total="2" data-series-finished="2" data-series-cost="合计 ¥78.25">
+    
+    <article class="book-card" data-series="婚姻剧毒" data-series-rank="11" data-series-total="2" data-series-finished="2" data-volume="1">
       <a class="book-cover-link" href="books/14.html" aria-label="查看《婚姻剧毒 第1卷（首限）》详情">
       <div class="book-cover">
         <img src="uploads/f68d38c0e7244cb384bc8de09d888882.jpg" alt="《婚姻剧毒 第1卷（首限）》封面" loading="lazy" width="300" height="400">
@@ -1410,8 +1773,9 @@
         <span class="reading-label">已读</span>
       </div>
       </a>
-      <div class="book-info"><a class="book-title-link" href="books/14.html"><h3>婚姻剧毒 第1卷（首限）</h3></a>
+      <div class="book-info"><a class="book-title-link" href="books/14.html"><h3>婚姻剧毒 第1卷<span hidden>（首限）</span></h3></a>
         <span class="volume-status" data-status="已读">已读</span>
+        <span class="collection-badge" data-variant="limited">首限</span>
         
         <div class="book-details">
           <span class="edition-label">台版</span>
@@ -1426,7 +1790,8 @@
     
     
     
-    <article class="book-card" data-series="婚姻剧毒" data-series-total="2" data-series-finished="2" data-series-cost="合计 ¥78.25">
+    
+    <article class="book-card" data-series="婚姻剧毒" data-series-rank="11" data-series-total="2" data-series-finished="2" data-volume="6">
       <a class="book-cover-link" href="books/13.html" aria-label="查看《婚姻剧毒 第6卷（首限）》详情">
       <div class="book-cover">
         <img src="uploads/0ee4e139676f4500a3ac47f0b22f1ae2.jpg" alt="《婚姻剧毒 第6卷（首限）》封面" loading="lazy" width="300" height="400">
@@ -1435,8 +1800,9 @@
         <span class="reading-label">已读</span>
       </div>
       </a>
-      <div class="book-info"><a class="book-title-link" href="books/13.html"><h3>婚姻剧毒 第6卷（首限）</h3></a>
+      <div class="book-info"><a class="book-title-link" href="books/13.html"><h3>婚姻剧毒 第6卷<span hidden>（首限）</span></h3></a>
         <span class="volume-status" data-status="已读">已读</span>
+        <span class="collection-badge" data-variant="limited">首限</span>
         
         <div class="book-details">
           <span class="edition-label">台版</span>
@@ -1451,17 +1817,19 @@
     
     
     
-    <article class="book-card" data-series="恋人不行" data-series-total="1" data-series-finished="1" data-series-cost="合计 ¥80.00">
+    
+    <article class="book-card" data-series="恋人不行" data-series-rank="12" data-series-total="1" data-series-finished="1" data-volume="7">
       <a class="book-cover-link" href="books/12.html" aria-label="查看《我们不可能成为恋人！绝对不行。（※似乎可行？） 第7卷（首限）》详情">
       <div class="book-cover">
         <img src="uploads/990a1d8ce2884400ad79f9b79db2f199.jpg" alt="《我们不可能成为恋人！绝对不行。（※似乎可行？） 第7卷（首限）》封面" loading="lazy" width="300" height="400">
         
-        <span class="category-label">漫画</span>
+        <span class="category-label">轻小说</span>
         <span class="reading-label">已读</span>
       </div>
       </a>
-      <div class="book-info"><a class="book-title-link" href="books/12.html"><h3>我们不可能成为恋人！绝对不行。（※似乎可行？） 第7卷（首限）</h3></a>
+      <div class="book-info"><a class="book-title-link" href="books/12.html"><h3>我们不可能成为恋人！绝对不行。（※似乎可行？） 第7卷<span hidden>（首限）</span></h3></a>
         <span class="volume-status" data-status="已读">已读</span>
+        <span class="collection-badge" data-variant="limited">首限</span>
         
         <div class="book-details">
           <span class="edition-label">台版</span>
@@ -1476,7 +1844,8 @@
     
     
     
-    <article class="book-card" data-series="坂本日常" data-series-total="4" data-series-finished="4" data-series-cost="合计 ¥116.00">
+    
+    <article class="book-card" data-series="坂本日常" data-series-rank="13" data-series-total="4" data-series-finished="4" data-volume="5">
       <a class="book-cover-link" href="books/11.html" aria-label="查看《坂本日常 第5卷（首限）》详情">
       <div class="book-cover">
         <img src="uploads/e2c60b596b3448dda9fe902eebc2c1dc.jpg" alt="《坂本日常 第5卷（首限）》封面" loading="lazy" width="300" height="400">
@@ -1485,8 +1854,9 @@
         <span class="reading-label">已读</span>
       </div>
       </a>
-      <div class="book-info"><a class="book-title-link" href="books/11.html"><h3>坂本日常 第5卷（首限）</h3></a>
+      <div class="book-info"><a class="book-title-link" href="books/11.html"><h3>坂本日常 第5卷<span hidden>（首限）</span></h3></a>
         <span class="volume-status" data-status="已读">已读</span>
+        <span class="collection-badge" data-variant="limited">首限</span>
         
         <div class="book-details">
           <span class="edition-label">台版</span>
@@ -1501,7 +1871,8 @@
     
     
     
-    <article class="book-card" data-series="坂本日常" data-series-total="4" data-series-finished="4" data-series-cost="合计 ¥116.00">
+    
+    <article class="book-card" data-series="坂本日常" data-series-rank="13" data-series-total="4" data-series-finished="4" data-volume="9">
       <a class="book-cover-link" href="books/10.html" aria-label="查看《坂本日常 第9卷（首限）》详情">
       <div class="book-cover">
         <img src="uploads/34889b7ab3824cc1bed8f6f90fd1a863.jpg" alt="《坂本日常 第9卷（首限）》封面" loading="lazy" width="300" height="400">
@@ -1510,8 +1881,9 @@
         <span class="reading-label">已读</span>
       </div>
       </a>
-      <div class="book-info"><a class="book-title-link" href="books/10.html"><h3>坂本日常 第9卷（首限）</h3></a>
+      <div class="book-info"><a class="book-title-link" href="books/10.html"><h3>坂本日常 第9卷<span hidden>（首限）</span></h3></a>
         <span class="volume-status" data-status="已读">已读</span>
+        <span class="collection-badge" data-variant="limited">首限</span>
         
         <div class="book-details">
           <span class="edition-label">台版</span>
@@ -1526,7 +1898,8 @@
     
     
     
-    <article class="book-card" data-series="坂本日常" data-series-total="4" data-series-finished="4" data-series-cost="合计 ¥116.00">
+    
+    <article class="book-card" data-series="坂本日常" data-series-rank="13" data-series-total="4" data-series-finished="4" data-volume="10">
       <a class="book-cover-link" href="books/9.html" aria-label="查看《坂本日常 第10卷（首限）》详情">
       <div class="book-cover">
         <img src="uploads/5bf704b110bb40b18f0cb190269b517a.jpg" alt="《坂本日常 第10卷（首限）》封面" loading="lazy" width="300" height="400">
@@ -1535,8 +1908,9 @@
         <span class="reading-label">已读</span>
       </div>
       </a>
-      <div class="book-info"><a class="book-title-link" href="books/9.html"><h3>坂本日常 第10卷（首限）</h3></a>
+      <div class="book-info"><a class="book-title-link" href="books/9.html"><h3>坂本日常 第10卷<span hidden>（首限）</span></h3></a>
         <span class="volume-status" data-status="已读">已读</span>
+        <span class="collection-badge" data-variant="limited">首限</span>
         
         <div class="book-details">
           <span class="edition-label">台版</span>
@@ -1551,7 +1925,8 @@
     
     
     
-    <article class="book-card" data-series="坂本日常" data-series-total="4" data-series-finished="4" data-series-cost="合计 ¥116.00">
+    
+    <article class="book-card" data-series="坂本日常" data-series-rank="13" data-series-total="4" data-series-finished="4" data-volume="11">
       <a class="book-cover-link" href="books/8.html" aria-label="查看《坂本日常 第11卷（普首）》详情">
       <div class="book-cover">
         <img src="uploads/b5a18e0a44214e3e90fe843a171f8c38.jpg" alt="《坂本日常 第11卷（普首）》封面" loading="lazy" width="300" height="400">
@@ -1563,6 +1938,7 @@
       <div class="book-info"><a class="book-title-link" href="books/8.html"><h3>坂本日常 第11卷（普首）</h3></a>
         <span class="volume-status" data-status="已读">已读</span>
         
+        
         <div class="book-details">
           <span class="edition-label">台版</span>
           <div class="book-credits"><span>作者：铃木祐斗</span><span>出版社：东立</span></div>
@@ -1576,7 +1952,8 @@
     
     
     
-    <article class="book-card" data-series="魔女与使魔" data-series-total="2" data-series-finished="2" data-series-cost="合计 ¥68.72">
+    
+    <article class="book-card" data-series="魔女与使魔" data-series-rank="14" data-series-total="2" data-series-finished="2" data-volume="1">
       <a class="book-cover-link" href="books/6.html" aria-label="查看《魔女与使魔 第1卷（普版）》详情">
       <div class="book-cover">
         <img src="uploads/bfa3232d39ff42d9a2d224715ad3fbb8.jpg" alt="《魔女与使魔 第1卷（普版）》封面" loading="lazy" width="300" height="400">
@@ -1585,8 +1962,9 @@
         <span class="reading-label">已读</span>
       </div>
       </a>
-      <div class="book-info"><a class="book-title-link" href="books/6.html"><h3>魔女与使魔 第1卷（普版）</h3></a>
+      <div class="book-info"><a class="book-title-link" href="books/6.html"><h3>魔女与使魔 第1卷<span hidden>（普版）</span></h3></a>
         <span class="volume-status" data-status="已读">已读</span>
+        <span class="collection-badge" data-variant="regular">普版</span>
         
         <div class="book-details">
           <span class="edition-label">台版</span>
@@ -1601,7 +1979,8 @@
     
     
     
-    <article class="book-card" data-series="魔女与使魔" data-series-total="2" data-series-finished="2" data-series-cost="合计 ¥68.72">
+    
+    <article class="book-card" data-series="魔女与使魔" data-series-rank="14" data-series-total="2" data-series-finished="2" data-volume="4">
       <a class="book-cover-link" href="books/7.html" aria-label="查看《魔女与使魔 第4卷（首限）》详情">
       <div class="book-cover">
         <img src="uploads/1078f44106c54d8a8c6363ecefb0d7e8.jpg" alt="《魔女与使魔 第4卷（首限）》封面" loading="lazy" width="300" height="400">
@@ -1610,8 +1989,9 @@
         <span class="reading-label">已读</span>
       </div>
       </a>
-      <div class="book-info"><a class="book-title-link" href="books/7.html"><h3>魔女与使魔 第4卷（首限）</h3></a>
+      <div class="book-info"><a class="book-title-link" href="books/7.html"><h3>魔女与使魔 第4卷<span hidden>（首限）</span></h3></a>
         <span class="volume-status" data-status="已读">已读</span>
+        <span class="collection-badge" data-variant="limited">首限</span>
         
         <div class="book-details">
           <span class="edition-label">台版</span>
@@ -1626,7 +2006,8 @@
     
     
     
-    <article class="book-card" data-series="伪恋" data-series-total="1" data-series-finished="1" data-series-cost="合计 ¥56.00">
+    
+    <article class="book-card" data-series="伪恋" data-series-rank="15" data-series-total="1" data-series-finished="1" data-volume="1">
       <a class="book-cover-link" href="books/5.html" aria-label="查看《伪恋 爱藏版 第1卷（首限）》详情">
       <div class="book-cover">
         <img src="uploads/95f668c8c66b43aab87216c1f36859e3.jpg" alt="《伪恋 爱藏版 第1卷（首限）》封面" loading="lazy" width="300" height="400">
@@ -1635,8 +2016,9 @@
         <span class="reading-label">已读</span>
       </div>
       </a>
-      <div class="book-info"><a class="book-title-link" href="books/5.html"><h3>伪恋 爱藏版 第1卷（首限）</h3></a>
+      <div class="book-info"><a class="book-title-link" href="books/5.html"><h3>伪恋 爱藏版 第1卷<span hidden>（首限）</span></h3></a>
         <span class="volume-status" data-status="已读">已读</span>
+        <span class="collection-badge" data-variant="limited">首限</span>
         
         <div class="book-details">
           <span class="edition-label">台版</span>
